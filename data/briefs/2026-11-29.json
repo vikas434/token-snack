@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-29",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "This site's current brief schema does not support a GITHUB PICK section. Today's pick, google-labs-code/stitch-skills (13.9k stars, +293 today on GitHub trending, live-verified on the repo page itself rather than via the search API), is recorded in the private pipeline and the daily email but omitted here until the schema is extended."
+    }
+  ],
+  "items": [
+    {
+      "slug": "claude-install-artifact-as-app",
+      "section": "SHIPPED",
+      "title": "Claude ships \"Install an artifact as an app\" (beta) -- any artifact becomes a standalone desktop app",
+      "summary": "Open an artifact in Claude Desktop, pick \"Install as app\" from the title menu, right-click menu, or Share, and it becomes its own windowed app with its own icon -- still the same artifact, so later edits update the app too. Requires Claude for Mac or Windows 6.28899.0+, rolling out in beta across Free through Enterprise plans. Apps can request notifications, keyboard shortcuts, float-on-top, a menu bar/tray icon, or full computer access, each asked for per-version; full access lets the app run any program and read, change or delete files, and Anthropic does not review apps before install. At launch: no Linux, web or mobile; template-based artifacts (Docs/Slides/Sheets), legacy artifacts, and Cowork live artifacts can't be installed.",
+      "why": "Turns a one-off Claude artifact into something that behaves like a real local app, without touching a packaging pipeline.",
+      "actionLabel": "Try this",
+      "action": "If you've built a useful tool as a Claude artifact, open it in Claude Desktop and try \"Install as app\" from the title menu -- just don't grant full computer access without reading what that permission allows.",
+      "permalink": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "New beta feature confirmed via the Help Center article's own \"Updated this week\" marker; not covered in any prior day's brief."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-fetched the exact permalink fresh this run; HTTP 200, resolves to the article itself."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Checked line-by-line against the freshly fetched article text, including the version requirement and the full limitations list."},
+        {"check": "Watch material", "result": "N/A", "reason": "Searched Anthropic's YouTube channel for a demo of this specific feature; none found."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly usable for anyone who has already built a tool as a Claude artifact."}
+      ]
+    },
+    {
+      "slug": "eric-dong-gemini4-thinking-level-routing",
+      "section": "ON LINKEDIN",
+      "title": "Eric Dong (Google Cloud AI): a working Planner+Executor pattern for routing Gemini 4 thinking levels mid-conversation",
+      "summary": "On the same prompt, moving Gemini 4 Neon from HIGH to XHIGH thinking jumped thinking tokens 4.2x (2,518 to 10,665) and latency from 22.6s to 93.9s, so Eric Dong's runnable notebook routes a Planner/Executor loop across Carbon, Neon, and Hydrogen (same API schema, 1M context) instead of running one model at max effort throughout: Neon writes the spec at high, Hydrogen implements and writes tests at high/medium, and only the final review runs Neon at xhigh -- which in his live run caught 3 real security bugs Hydrogen's code had introduced.",
+      "why": "A concrete, numbers-backed version of \"don't pay xhigh prices for routine turns,\" applicable to any multi-step coding-agent harness.",
+      "actionLabel": "Angle for you",
+      "action": "The escalate-on-friction rule (keep the cheap model running until tests fail twice, not every turn) maps directly onto a Claude-based agent harness too.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7531838864353828865/",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Posted 12 hours before this run; checked against the feedback artifact's item history and the two most recent Drive log entries -- not a duplicate."},
+        {"check": "Link works", "result": "PASS", "reason": "Permalink extracted via the post's own \"Embed this post\" dialog (shadow-DOM urn:li:share id) and re-opened fresh this run; full content matches."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Numbers and the 5-pattern structure checked against the live post text."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Concrete thinking-budget routing pattern directly relevant to agent-harness work."}
+      ]
+    },
+    {
+      "slug": "pawel-huryn-shipping-agents-safely",
+      "section": "ON LINKEDIN",
+      "title": "Pawel Huryn: the guardrails that matter when you ship an AI agent to real customers, not just run one yourself",
+      "summary": "Huryn's Invoice Agent changes real billing details in Stripe, so he separates what lives in the prompt (hoped-for rules) from what's enforced in code (guarantees): restrict which tools the agent has access to, pin tool parameters so code injects the signed-in customer, and require a human click before any change saves. He chose the Messages API over the Agent SDK after testing ($0.003/message vs $0.041), and points to a 6-test security checklist mapped to OWASP's Top 10 for LLM apps.",
+      "why": "The prompt-vs-code enforcement boundary is what separates a demo that mostly behaves from something safe for paying customers.",
+      "actionLabel": "Angle for you",
+      "action": "If any of your agent work touches real user data or writes, audit it against the three code-level guardrails -- tool restriction, parameter pinning, human-in-the-loop.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7532504682653638656/",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Posted 8 hours before this run; checked against feedback artifact and recent Drive log entries -- not a duplicate."},
+        {"check": "Link works", "result": "PASS", "reason": "Permalink extracted via the same shadow-DOM embed method and re-opened fresh this run; full content and comment thread match."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Checked against the live post text, including the cost comparison figures."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly relevant to shipping production agents with real side effects."}
+      ]
+    },
+    {
+      "slug": "simonw-code-driven-ai-illustrations",
+      "section": "TRENDING ON X",
+      "title": "Simon Willison: code-driven illustrations are beating dedicated image models for anything you'll need to edit",
+      "summary": "Willison argues 2026's frontier LLMs got good enough at visual/design reasoning that writing SVG (or Canvas, Blender scripts, WebGPU shaders, PDF) now beats bitmap image models for anything you'll want to change later, because the output is code and can keep being edited without image-to-image drift. His worked example: a 1970s-style SVG conservation poster made with Gemini 4 Neon over several rounds, directly editable afterward in Inkscape or Illustrator. He says Claude Opus 5.5 and GPT-6 Astra can do the same for game assets and UI.",
+      "why": "A reframe worth keeping: the next time you need a diagram or mockup, a coding model writing SVG may get you a more editable result than an image generator.",
+      "actionLabel": "Angle for you",
+      "action": "Next time you'd reach for an image generator for a diagram or poster, try asking Claude to write it as SVG instead.",
+      "permalink": "https://x.com/simonw/status/2126735062469370191",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Posted 8 hours before this run (48K views at check time); not a duplicate of any recent pick."},
+        {"check": "Link works", "result": "PASS", "reason": "Found via the author's own profile timeline and re-opened fresh this run at the direct status URL; content matches."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Checked against a fresh fetch of the linked blog post, including the named models and the worked example."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "A genuinely different, actionable technique, not just commentary."}
+      ]
+    },
+    {
+      "slug": "langsmith-trace-access-controls",
+      "section": "STUDY",
+      "title": "LangSmith (Nov 17): admins can now restrict who sees trace inputs/outputs, separate from who sees cost and latency",
+      "summary": "Three new LangSmith Enterprise controls: admins can restrict visibility of trace inputs and outputs while engineers still see run trees, latency, cost and token usage; users can be grouped with per-workspace permissions layered on existing RBAC/ABAC; and admins can write trace-level ABAC policies checking root-run metadata like customer ID. Traces are stored at full fidelity; the controls govern only what each group can see.",
+      "why": "The access-control half of the same problem Enterprise Frontier Safeguards (a recent pick) solves on the model-provider side -- who inside your own org sees what a production agent said.",
+      "actionLabel": "Try this",
+      "action": "If your team runs agents handling sensitive user data through LangSmith, the metadata-based ABAC policies are worth reading closely -- note it's Enterprise-plan only.",
+      "permalink": "https://www.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Genuine Nov 17 feature release, distinct from yesterday's LangSmith Tool Gateway pick (credentials/approvals vs. trace visibility) -- not a duplicate."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-fetched fresh this run; HTTP 200, resolves to the article."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Checked against the fresh fetch, including the Enterprise-only availability caveat."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Concrete, specific controls rather than a general announcement; Enterprise-only limitation disclosed."}
+      ]
+    },
+    {
+      "slug": "workday-autocomplete-system-one",
+      "section": "WATCH QUEUE",
+      "title": "Autocomplete for Actions: System One from the UI to the DB -- Scott Roberts, Workday",
+      "summary": "Scott Roberts (Workday) on how Workday's Sana assistant uses a System One decision model, Jev, for two jobs: picking the right action card while a user is still typing, and running inside DuckDB as a SQL filter -- skipping a full LLM turn for requests too simple to justify one.",
+      "why": "Same decision-model pattern as this week's other picks, but the DuckDB-as-SQL-filter angle is a genuinely different application of it.",
+      "actionLabel": "Worth the drive",
+      "action": "12 minutes.",
+      "permalink": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Published 6 hours before this run; not a duplicate of any recent pick."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-opened fresh this run; confirmed correct channel (AI Engineer), title, and 12:26 runtime after an earlier mis-click on a Shorts clip was caught and corrected."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Checked against the video's own description read this run (no transcript tool available this session; description used, disclosed)."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Concrete System One application pattern, 12 minutes."}
+      ]
+    },
+    {
+      "slug": "glean-bounded-decisions-jev",
+      "section": "WATCH QUEUE",
+      "title": "Stop Paying LLM Prices for Yes-or-No Answers -- Chinmay Goyal, Glean",
+      "summary": "Chinmay Goyal (Glean Assistant) argues most AI-product steps -- classifying a query, routing to an expert, ranking suggestions, checking a citation -- are bounded decisions, not generation, and moved them to Jev: expert routing at about 8x lower latency, on-time follow-up suggestions in 99.2% of cases with zero invalid outputs, and consistent citation checks.",
+      "why": "A second, numbers-heavy data point for exactly when to stop routing a bounded decision through a full LLM call.",
+      "actionLabel": "Worth the drive",
+      "action": "16 minutes.",
+      "permalink": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Published 1 day before this run; not a duplicate of any recent pick."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-opened fresh this run; confirmed correct channel (AI Engineer), title, and 16:04 runtime."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Checked against the video's own description read this run (no transcript tool available this session; description used, disclosed)."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "A second concrete decision-model case study with hard numbers, 16 minutes."}
+      ]
+    }
+  ],
+  "dropped": [
+    {"title": "LangSmith Tool Gateway", "stage": "step 3", "reason": "Already covered as yesterday's (Nov 28) STUDY pick; would be a same-week duplicate."},
+    {"title": "\"Building Agent Harnesses with Jev\" -- LangChain", "stage": "step 3", "reason": "Same System One / decision-model story already represented by the Workday and Glean Watch Queue picks this run; a third angle on the same topic was not worth the slot."},
+    {"title": "A third LinkedIn post (Dejan Menges)", "stage": "step 3", "reason": "Cut to stay within the 2-item ON LINKEDIN ceiling; Eric Dong's and Pawel Huryn's posts judged more directly actionable."},
+    {"title": "elementalsouls/Claude-BugHunter (GitHub trending)", "stage": "step 3", "reason": "Higher daily star velocity than stitch-skills on GitHub's trending page, but a cybersecurity-agent tool outside the day-to-day React/TypeScript + Claude Code/Cursor workflow this pick is meant to serve."}
+  ]
+}
