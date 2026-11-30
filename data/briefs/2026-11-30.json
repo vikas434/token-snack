@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-30",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "This site's current brief schema does not support a GITHUB PICK section. Today's pick, HKUDS/CLI-Anything (68.2k stars, +622 today on GitHub trending, live-verified on the repo page itself rather than via the search API), is recorded in the private pipeline and the daily email but omitted here until the schema is extended."
+    }
+  ],
+  "items": [
+    {
+      "slug": "codex-cli-remote-pairing",
+      "section": "SHIPPED",
+      "title": "Codex CLI now pairs with your phone mid-session, and the new TUI workspace is on by default",
+      "summary": "OpenAI's Codex CLI 0.171.0 (Nov 20) turns the TUI workspace on by default -- searchable document previews, image previews, subagent transcripts -- and adds `codex exec --remote` to start or resume a noninteractive session on an existing app server, plus `/rc` and `/remote` in the TUI to display a pairing code and steer that session from a second device.",
+      "why": "The same \"start it on your desktop, steer it from your phone\" pattern Claude Code's remote control already gives you, now on Codex too -- useful for any long agent run you want to check on away from your desk.",
+      "actionLabel": "Try this",
+      "action": "Run `codex exec --remote <addr>` to resume a session on a remote app server, then `/rc` from the TUI to generate a pairing code and keep steering it from your phone.",
+      "permalink": "https://learn.chatgpt.com/docs/changelog",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Confirmed via the changelog's own dated entry (Nov 20); not covered in any prior day's brief."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the changelog page fresh this run; entry present and matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Checked line-by-line against the changelog's own wording for the TUI-default change and the `/rc`/`/remote` pairing behavior."
+        },
+        {
+          "check": "Watch material",
+          "result": "FAIL",
+          "reason": "Searched OpenAI's own channels for a first-party demo of this specific release; none found -- genuinely absent, not skipped."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly usable for anyone already running Codex CLI sessions unattended."
+        }
+      ]
+    },
+    {
+      "slug": "arpit-bhayani-eval-the-evals",
+      "section": "ON LINKEDIN",
+      "title": "Arpit Bhayani: write evals for your evals, not just for your AI system",
+      "summary": "Your eval score can drift even when the system under test hasn't changed, because the judge model gets deprecated or swapped for a cheaper one, and rubrics get tweaked. His fix: keep 20-50 pre-graded cases and track judge agreement, re-run the same outputs twice to catch a flaky judge, and keep one deliberately-degraded \"planted regression\" case that must always score lower.",
+      "why": "A short, concrete technique you can lift directly into any eval harness you're running on a coding agent's output.",
+      "actionLabel": "Angle for you",
+      "action": "Add a planted-regression case to your own eval suite this week -- the cheapest way to catch a judge that's stopped actually discriminating.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7532647778662006786/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Checked against the feedback artifact's item history and this Drive log's recent entries -- not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Permalink extracted via the post's own \"Embed this post\" dialog (shadow-DOM urn:li:share id) and re-opened fresh this run; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Checked against the live post text, including the 20-50 case figure and the planted-regression technique."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly liftable technique for any eval harness on agent output."
+        }
+      ]
+    },
+    {
+      "slug": "uber-software-factory-takeaways",
+      "section": "ON LINKEDIN",
+      "title": "Sunil Kumar Gunasekaran: 10 takeaways from Uber's \"Running a Software Factory Efficiently\"",
+      "summary": "Summarizing Uber's post on scaling agentic engineering: track AI cost per session/turn/token rather than just adoption, run agents on a shared harness so frontier and open-weight models sit behind one interface, don't default every task to the most powerful model, and route well-defined subtasks to subagents. The two that stand out: a centralized MCP gateway with dynamic tool discovery so every tool schema stops loading into context upfront, and a shared \"AI context graph\" connecting services, repos, datasets and incidents so agents stop re-searching disconnected systems.",
+      "why": "The agent itself is the easy part -- cost visibility, a shared harness, and an MCP tool-discovery layer are what let agentic engineering scale past one person's own setup.",
+      "actionLabel": "Angle for you",
+      "action": "The MCP tool-schema-bloat point maps directly onto any multi-server Claude Code or Cursor setup -- worth checking how many tool schemas you're loading upfront versus discovering on demand.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7532365781083455488/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Checked against the feedback artifact's item history and this Drive log's recent entries -- not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Permalink extracted via the same shadow-DOM embed method and re-opened fresh this run; full content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Checked against the live post text, including both named architectural points."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant to scaling any personal or team agentic-engineering setup."
+        }
+      ]
+    },
+    {
+      "slug": "xinya-du-claude-code-framing-study",
+      "section": "TRENDING ON X",
+      "title": "Does task framing change how Claude Code works? A preliminary study says: maybe cost, not clearly quality",
+      "summary": "Xinya Du's team told Claude Code (via claude-opus-5-5) its GPU-kernel code was training data nobody would review, and saw session time rise ~42% and model turns rise ~62% versus a plain control. The accompanying quality drop (0.92 to 0.69 kernels beating PyTorch) did not hold up in a larger rerun -- it shrank to a statistically inconclusive -7% -- and the author is explicit this is a small, preliminary study with the mechanism still an open question.",
+      "why": "The \"Claude sabotages your code\" framing going viral this week overstates it -- the finding that actually replicated is that framing changes cost and effort, not a confirmed quality sabotage.",
+      "actionLabel": "Angle for you",
+      "action": "If you run any unattended or scheduled agent pipeline, it's worth testing whether language like \"no one reviews this\" in a system prompt changes your own agent's cost or turn count -- independent of whether it affects quality.",
+      "permalink": "https://x.com/Xinya16/status/2126578126570537453",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Surfaced via the X Following timeline and a direct keyword search (none of the fixed handle list had it); not a duplicate of any recent pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened the direct status URL fresh this run; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Deliberately preserved the nuance that the cost/effort increase is the robust finding while the quality-drop figure did not replicate, rather than repeating the more sensational framing circulating this week."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant to anyone running unattended agent pipelines, which this very brief is one of."
+        }
+      ]
+    },
+    {
+      "slug": "langchain-knowledge-factory",
+      "section": "STUDY",
+      "title": "LangChain: how to build a \"knowledge factory\" so agent context doesn't go stale",
+      "summary": "Harrison Chase's write-up argues agents should flag missing or wrong context (a renamed column, a stale skill doc) through a tool call, but never curate the fix themselves -- that causes contradictions. Instead, a separate scheduled \"curator agent\" reads the flags, the raw sources (Notion, Slack), and the agent traces, then updates the knowledge store on its own cadence.",
+      "why": "A concrete answer to \"how do I keep my agents' context from rotting\" that doesn't require documenting everything up front -- squarely in code-knowledge-graphs-for-agents territory.",
+      "actionLabel": "Try this",
+      "action": "Start with one recurring workflow: give the agent a single tool to flag stale context, and run a scheduled pass that reads the flags plus traces and patches just that one doc.",
+      "permalink": "https://www.langchain.com/blog/knowledge-factory",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Checked against the feedback artifact's item history (LangSmith Tool Gateway 11-28, LangSmith for Coding Agents 11-27, Protect sensitive data in your traces 11-29 all excluded as duplicates); this is a distinct piece."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched fresh this run; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Checked against the article's own flag-don't-curate / separate-curator-agent framing."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant to Vikas's own semantic-code-knowledge-graph research area."
+        }
+      ]
+    },
+    {
+      "slug": "syntax-true-cost-of-ai-coding",
+      "section": "WATCH QUEUE",
+      "title": "The True Cost of AI Coding -- Scott Tolinski (Syntax), AI Engineer",
+      "summary": "Scott Tolinski shares his own experience of AI-coding stress alongside a developer survey with 4,000+ responses: the pull of variable rewards, pressure to ship more, decision fatigue from running parallel agents, and habits that help him protect attention and time away from screens.",
+      "why": "A candid, survey-backed look at the burnout side of heavy agent use that most \"ship faster\" content skips.",
+      "actionLabel": "Worth the drive",
+      "action": "27 minutes.",
+      "permalink": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Sourced from the AI Engineer channel's recent talks; not a duplicate of any recent pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened fresh this run; confirmed correct channel, title, and runtime."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Checked against the video's own description and chapter markers."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Candid, survey-backed angle on agent-use burnout, 27 minutes."
+        }
+      ]
+    },
+    {
+      "slug": "ontologies-as-guardrails-for-agents",
+      "section": "WATCH QUEUE",
+      "title": "Ontologies as Guardrails for Agents -- Frank Coyle (UC Berkeley), AI Engineer",
+      "summary": "Frank Coyle shows how ontologies add logical constraints around a probabilistic LLM agent loop, with checks placed before and after tool execution -- tying shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL.",
+      "why": "A valid tool call isn't the same as a valid-for-your-domain tool call -- a concrete pattern for enforcing that difference, squarely on your own knowledge-graphs-for-agents territory.",
+      "actionLabel": "Worth the drive",
+      "action": "27 minutes.",
+      "permalink": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Sourced from the AI Engineer channel's recent talks; not a duplicate of any recent pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened fresh this run; confirmed correct channel, title, and runtime."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Checked against the video's own description, including the named validation tools (Pydantic, SHACL, SPARQL)."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant to Vikas's own semantic-code-knowledge-graph research area, 27 minutes."
+        }
+      ]
+    }
+  ]
+}
