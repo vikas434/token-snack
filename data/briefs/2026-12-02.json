@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-02",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "This site's current brief schema does not support a GITHUB PICK section. Today's pick, Tracer-Cloud/opensre (17.4k stars, live-verified on the repo page, Public Alpha), is recorded in the private pipeline and the daily email but omitted here until the schema is extended."
+    }
+  ],
+  "items": [
+    {
+      "slug": "amazon-ergo-frontier-open-weights",
+      "section": "SHIPPED",
+      "title": "Amazon launches Ergo: its first frontier open-weights model, built for agentic coding",
+      "summary": "1.1T-parameter mixture-of-experts model (55B active per token, 1M context), trained from scratch in 11 months. Ranks #1 among open-weights models on held-out agentic coding and professional-work evals. Runs 400+ tok/s on Bedrock/Trainium3 ($1/$3 per M tokens), or download the weights from Hugging Face and run it yourself with SGLang or vLLM. Works with Claude Code, Codex, OpenCode and Kiro today.",
+      "why": "The first time a major cloud vendor has shipped an open-weights model genuinely built and benchmarked for agentic coding, not retrofitted from a chat model -- and you can point your own coding agent at it today, hosted or self-run.",
+      "actionLabel": "Try this",
+      "action": "Point Claude Code or Cursor at amazon/ergo-1.0 via Bedrock for one real task this week and compare cost/latency against what you're using now.",
+      "permalink": "https://www.aboutamazon.com/amazon-ergo",
+      "watch": {
+        "label": "Watch",
+        "url": "https://www.youtube.com/watch?v=6-LdlFZfW9c"
+      },
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Followed a weak signal (a Vercel AI Gateway catalog listing + an excited LinkedIn post) through to Amazon's own primary announcement; checked against the Drive run log's full history back through late November -- not a duplicate, and a genuine capability launch, not pricing/funding news."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched aboutamazon.com/amazon-ergo fresh this run via live browser (WebFetch failed with client_error on this host, so the browser path was used and confirmed loading)."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Parameter count, active-params, context length, benchmark claim, pricing and framework-compatibility list all checked line-by-line against Amazon's own announcement page."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "Found a genuine first-party demo video, 'Introducing Amazon Ergo,' on the official AWS Developers YouTube channel."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "A frontier open-weights model launch from a new entrant, directly usable in Vikas's own coding-agent stack today -- clears the bar easily."
+        }
+      ]
+    },
+    {
+      "slug": "vercel-egress-firewall-private-beta",
+      "section": "SHIPPED",
+      "title": "Vercel Egress Firewall enters private beta: one outbound policy across Functions and Sandboxes",
+      "summary": "A single allow/block policy for outbound domains and IPs, applied across every Vercel Function and Sandbox without per-project networking config. Includes monitoring and investigation of blocked traffic, plus optional routing through Secure Compute.",
+      "why": "A real answer to \"what is my agent actually allowed to talk to\" for anything you run as a Vercel Function or Sandbox -- set once, not per project.",
+      "actionLabel": "Try this",
+      "action": "If you run agent workloads on Vercel Sandboxes, request private-beta access and set one block-by-default egress policy on a test project.",
+      "permalink": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine new capability (unified egress policy), not a pricing or benchmark post; checked against recent Drive log history -- no prior mention."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the changelog page fresh this run; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Checked against the changelog's own description of scope (Functions + Sandboxes), monitoring, and Secure Compute routing."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Watch check applies to SHIPPED items generally but no first-party demo video was found for this specific feature; genuinely absent."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant to anyone running agent sandboxes on Vercel -- concrete, actionable this week."
+        }
+      ]
+    },
+    {
+      "slug": "bhayani-harness-session-amnesia",
+      "section": "ON LINKEDIN",
+      "title": "Arpit Bhayani: \"2027 is going to be the year of harnesses\" -- a concrete fix for agent session amnesia",
+      "summary": "Long-running coding agents fail the same three ways: one-shotting until they run out of context, declaring victory early, and marking a feature \"done\" after only a unit test. His fix: a first session writes a progress file and a ~100-item failing feature checklist; every later session starts by reading the git log and progress file, runs an end-to-end check, picks one feature, then commits and leaves notes for the next session.",
+      "why": "A boring, concrete pattern for exactly the cross-session agent-memory problem your own harness work runs into.",
+      "actionLabel": "Angle for you",
+      "action": "Try the progress-file + failing-checklist pattern on your next multi-session agent task instead of relying on context compaction alone.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7533373830808096768/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Real discourse/technique post, not an \"excited to announce\"; checked against recent briefs, not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Permalink extracted via the post's own 'Embed this post' share dialog (shadow-DOM JS walk for the iframe embed code) and re-opened fresh to confirm it resolves to this exact post."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read the full post text side-by-side with the draft; the three failure modes and the progress-file/checklist fix are represented accurately."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Specific, adoptable workflow pattern rather than generic commentary."
+        }
+      ]
+    },
+    {
+      "slug": "google-egm-lite-review-workflow",
+      "section": "ON LINKEDIN",
+      "title": "Google's internal \"Elephant-Goldfish\" review workflow gets a lightweight mode: /egm-lite",
+      "summary": "Google open-sourced egm-lite, a 5-step loop (critique pause, checklist & spec check, execute & test, adversarial review, resolve findings) for small everyday changes -- a bug fix or doc update -- without the full brainstorm-spec-five-stage-review ceremony. Live now in the open-source EGM plugin for Antigravity, Claude Code and Codex.",
+      "why": "A review workflow scaled to the size of the change, so small fixes stop getting either zero review or the full heavyweight process.",
+      "actionLabel": "Angle for you",
+      "action": "Install the EGM plugin in Claude Code and run /egm-lite on your next small bug fix or refactor instead of skipping review entirely.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7532927200074051584/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "A real open-sourced workflow/tool, not a vague opinion post; checked against recent briefs history, not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Permalink extracted via the same 'Embed this post' shadow-DOM method and re-opened fresh to confirm it resolves correctly."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read the post and its linked EGM plugin repo description side-by-side with the draft."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "A concrete, installable process tool directly applicable to Vikas's own Claude Code usage."
+        }
+      ]
+    },
+    {
+      "slug": "swyx-gemini-neon-perf-engineer",
+      "section": "TRENDING ON X",
+      "title": "swyx: Gemini Neon is \"the best performance engineer\" he's used, in two prompts",
+      "summary": "swyx reports Gemini 4 Neon finding and fixing both real and perceived perf issues with just two prompts -- \"find speed issues\" and \"fix for perf and perceived perf\" -- and calls it effectively unlimited on the $200/mo tier. His one gripe: its computer-use (CUA) is still weaker than Codex's.",
+      "why": "A two-prompt recipe, not just a vibe -- something you can try on your own codebase in the next ten minutes.",
+      "actionLabel": "Angle for you",
+      "action": "Run those exact two prompts against Gemini 4 Neon on a slow page or endpoint you already have and see what it flags.",
+      "permalink": "https://x.com/swyx/status/2127851987467444559",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine hands-on capability report with a specific technique, not hype; checked against recent briefs, not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened the status URL fresh; get_page_text initially surfaced an adjacent quote-tweet's content, so verified against the page's <title> tag and a screenshot of the actual tweet text at that permalink."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read the confirmed tweet text side-by-side with the draft; both prompts and the CUA caveat are represented accurately."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "A specific, immediately testable two-prompt technique rather than general commentary."
+        }
+      ]
+    },
+    {
+      "slug": "dlai-tabular-foundation-models",
+      "section": "STUDY",
+      "title": "DeepLearning.AI: Tabular Foundation Models for Data Science Agents",
+      "summary": "New short course (Prior Labs, 1h32m) on TabPFN, an open-weight model that predicts on new tabular datasets via in-context learning instead of per-dataset training. The last lesson covers giving an LLM agent a pretrained tabular model as a callable prediction tool.",
+      "why": "The course itself is tabular-prediction-focused, not coding-agent-focused -- worth it mainly for one transferable idea: exposing a specialized pretrained model as a tool call for an agent, the same pattern you'd use to put a code-knowledge-graph model behind your own agents.",
+      "actionLabel": "Try this",
+      "action": "Skip straight to the \"connecting a tabular model to an agent\" lesson (~11 min) if you're short on time.",
+      "permalink": "https://www.deeplearning.ai/courses/tabular-foundation-models-for-data-science-agents",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "A genuinely new course (checked DeepLearning.AI's daily listing), not previously covered in recent briefs."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the course page fresh this run; loads and matches the described content."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read the course syllabus/lesson list side-by-side with the draft."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Honest, narrow justification: the course is tangential to Vikas's day job, but the agent-tool-exposure pattern in the final lesson is directly transferable to his PhD research area of exposing a specialized model as an agent tool -- not oversold as broadly relevant."
+        }
+      ]
+    },
+    {
+      "slug": "cs-dojo-agent-orchestration-patterns",
+      "section": "WATCH QUEUE",
+      "title": "7 agent orchestration patterns backed by research -- CS Dojo",
+      "summary": "Seven research-backed patterns for orchestrating multi-agent AI coding workflows, with a companion citations-and-prompts page linked in the description.",
+      "why": "A structured rundown of orchestration patterns rather than one team's anecdote -- useful as a checklist against your own harness design.",
+      "actionLabel": "Worth the drive",
+      "action": "14 minutes.",
+      "permalink": "https://www.youtube.com/watch?v=IA6tr2Vq-3s",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Found via the YouTube personalized shelf; substantive research-backed content, not filler; not a duplicate of recent briefs."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened the video URL fresh; loads correctly."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "TubeAlfred transcript tool was unavailable this run (confirmed absent via tool search); summary built from the video description, chapters and top comments instead, disclosed here."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Watch Queue items are themselves the watch material."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Structured, citation-backed pattern list directly useful for harness design work."
+        }
+      ]
+    },
+    {
+      "slug": "langchain-proactive-agent-engineering",
+      "section": "WATCH QUEUE",
+      "title": "Proactive Agent Engineering -- Sydney Runkle, LangChain",
+      "summary": "As agents take on longer goals, the bottleneck shifts to human attention. Covers proactive agents that respond to events and schedules, memory that learns from past context and outcomes, \"dreaming\" pipelines, useful silence, review interfaces, and gradual autonomy.",
+      "why": "Memory and gradual-autonomy design are exactly the harness-level problems that show up once an agent runs longer than one session.",
+      "actionLabel": "Worth the drive",
+      "action": "29 minutes.",
+      "permalink": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Found via the YouTube personalized shelf; a substantive talk from a LangChain engineer, not a duplicate of recent briefs."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened the video URL fresh; loads correctly."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "TubeAlfred transcript tool was unavailable this run; summary built from the video description, chapters and top comments instead, disclosed here."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Watch Queue items are themselves the watch material."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly addresses memory and autonomy-design problems relevant to long-running agent harnesses."
+        }
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "HKUDS/CLI-Anything (GitHub trending)",
+      "stage": "step 2",
+      "reason": "Duplicate of a pick already covered in the Nov 30 brief."
+    },
+    {
+      "title": "google-labs-code/stitch-skills (GitHub trending)",
+      "stage": "step 2",
+      "reason": "Duplicate of a pick already covered in the Nov 29 brief."
+    },
+    {
+      "title": "cursor/plugins",
+      "stage": "step 2",
+      "reason": "Duplicate of the Dec 1 brief's GitHub Pick (already covered there)."
+    },
+    {
+      "title": "Codex CLI 0.171.0 release notes",
+      "stage": "step 2",
+      "reason": "Duplicate of a SHIPPED item already covered in the Nov 30 brief."
+    },
+    {
+      "title": "Simon Willison: code-driven AI illustrations",
+      "stage": "step 2",
+      "reason": "Duplicate of a story already covered in the Nov 29 and Dec 1 briefs."
+    }
+  ]
+}
