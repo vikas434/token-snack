@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-03",
+  "notice": "No local-browser access this run, so LinkedIn, X and the Watch Queue could not be checked today.",
+  "skipped": [
+    { "section": "ON LINKEDIN", "reason": "Local browser unavailable this run (not signed in / not connected) -- not checked." },
+    { "section": "TRENDING ON X", "reason": "Local browser unavailable this run (not signed in / not connected) -- not checked." },
+    { "section": "WATCH QUEUE", "reason": "Local browser unavailable this run; no personalized YouTube shelf could be read -- not checked." },
+    { "section": "GITHUB PICK", "reason": "Tencent/LoopForge (6.2k stars, +149 today, live-verified) found and verified, included in the email and feedback artifact, but this public site schema has no GITHUB PICK section (see scripts/build.py SECTIONS)." }
+  ],
+  "items": [
+    {
+      "slug": "claude-code-review-md-folder-level",
+      "section": "SHIPPED",
+      "title": "Claude Code: /code-review now reads REVIEW.md at every folder level, not just the repo root",
+      "summary": "v2.1.333 let local /code-review follow a REVIEW.md at a repo's root; v2.1.334 extended it to also follow REVIEW.md files in any folder above a changed file.",
+      "why": "You can scope code-review guidance per package in a monorepo, in your own terminal, not only through the hosted GitHub app.",
+      "actionLabel": "Try this",
+      "action": "Drop a REVIEW.md describing what actually matters into one folder you review a lot, then run /code-review there.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        { "check": "Meaningful", "result": "PASS", "reason": "Genuine capability change, not a rehash; checked against recent log history, not a duplicate." },
+        { "check": "Link works", "result": "PASS", "reason": "Re-fetched fresh this run; shows both version entries clearly." },
+        { "check": "Summary accurate", "result": "PASS", "reason": "Matches the changelog's own wording for both versions." },
+        { "check": "Watch material", "result": "N/A", "reason": "Searched for a first-party demo of this specific feature; none found." },
+        { "check": "Worth the time", "result": "PASS", "reason": "Zero-cost, usable today by anyone on Claude Code." }
+      ]
+    },
+    {
+      "slug": "vercel-security-review-deep-scans",
+      "section": "SHIPPED",
+      "title": "Vercel Security Review: Deep Scans cover a repo's entire history, not just new pushes",
+      "summary": "An on-demand scan snapshots the default branch, partitions the code, and runs a review agent per partition in parallel, reading commit history to catch regressions like a removed authorization check.",
+      "why": "This is the actual scanning mechanism behind the feature, not just a beta announcement.",
+      "actionLabel": "Try this",
+      "action": "Run vercel security scan --repository on an existing repo to see the partition plan and cost estimate before spending anything.",
+      "permalink": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "eval": [
+        { "check": "Meaningful", "result": "PASS", "reason": "Genuine new capability (full-branch on-demand scan vs push-only); not a duplicate of the earlier Security Review beta ship." },
+        { "check": "Link works", "result": "PASS", "reason": "Re-fetched fresh this run; content matches." },
+        { "check": "Summary accurate", "result": "PASS", "reason": "Matches the changelog's description of partitioning, parallel agents, and commit-history analysis." },
+        { "check": "Watch material", "result": "N/A", "reason": "Searched for a first-party demo of this specific feature; none found." },
+        { "check": "Worth the time", "result": "PASS", "reason": "Concrete, reusable mechanism; directly answers a past ask for more technical depth." }
+      ]
+    },
+    {
+      "slug": "langchain-finetune-docs-agent-traces",
+      "section": "STUDY",
+      "title": "LangChain fine-tuned an open model on their own docs agent's production traces",
+      "summary": "Fine-tuned GLM 5.3 Flash on real traces from their production docs assistant, built a held-out benchmark from real traces, compared three training methods, and ran a live traffic split against the base model and a competitor.",
+      "why": "A real production deployment with before/after numbers from live traffic, not an internal benchmark-only write-up.",
+      "actionLabel": "Try this",
+      "action": "Before fine-tuning any agent of your own, build a small held-out benchmark from its real traces first.",
+      "permalink": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+      "eval": [
+        { "check": "Meaningful", "result": "PASS", "reason": "Real production case study with concrete metrics, not positioning copy; freshest LangChain post, not a duplicate." },
+        { "check": "Link works", "result": "PASS", "reason": "Re-fetched fresh this run; content matches." },
+        { "check": "Summary accurate", "result": "PASS", "reason": "Benchmark scores, cost figures and method comparison all checked against the source." },
+        { "check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item." },
+        { "check": "Worth the time", "result": "PASS", "reason": "Directly reusable methodology for agent fine-tuning work." }
+      ]
+    }
+  ],
+  "dropped": []
+}
