@@ -1,10 +1,9 @@
 {
   "date": "2026-12-03",
-  "notice": "No local-browser access this run, so LinkedIn, X and the Watch Queue could not be checked today.",
+  "notice": "Chrome access came back after the morning send. ON LINKEDIN is now real (2 items). TRENDING ON X was checked properly too, but nothing cleared the eval gate -- top candidates were a Community-Note-flagged fake, a stale repo being recycled as if new, and the same Amazon Ergo story already used on LinkedIn. WATCH QUEUE is still unchecked this run.",
   "skipped": [
-    { "section": "ON LINKEDIN", "reason": "Local browser unavailable this run (not signed in / not connected) -- not checked." },
-    { "section": "TRENDING ON X", "reason": "Local browser unavailable this run (not signed in / not connected) -- not checked." },
-    { "section": "WATCH QUEUE", "reason": "Local browser unavailable this run; no personalized YouTube shelf could be read -- not checked." },
+    { "section": "TRENDING ON X", "reason": "Checked with live browser access; nothing cleared the eval gate. Top candidates: a Community-Note-flagged fabricated post (fake 'Google released 10 agent design patterns' claim, debunked on the post itself), a stale July 2026 repo (andrewyng/openworker) being recycled by an engagement account as if new, and an independent benchmark post about Amazon Ergo that would duplicate the ON LINKEDIN item below." },
+    { "section": "WATCH QUEUE", "reason": "Not part of this run's follow-up check (user asked specifically for LinkedIn and X); still unchecked." },
     { "section": "GITHUB PICK", "reason": "Tencent/LoopForge (6.2k stars, +149 today, live-verified) found and verified, included in the email and feedback artifact, but this public site schema has no GITHUB PICK section (see scripts/build.py SECTIONS)." }
   ],
   "items": [
@@ -40,6 +39,40 @@
         { "check": "Summary accurate", "result": "PASS", "reason": "Matches the changelog's description of partitioning, parallel agents, and commit-history analysis." },
         { "check": "Watch material", "result": "N/A", "reason": "Searched for a first-party demo of this specific feature; none found." },
         { "check": "Worth the time", "result": "PASS", "reason": "Concrete, reusable mechanism; directly answers a past ask for more technical depth." }
+      ]
+    },
+    {
+      "slug": "amazon-ergo-open-weight-moe",
+      "section": "ON LINKEDIN",
+      "title": "Amazon enters the open-weight race with Ergo, a 1.1T-parameter MoE that just topped the US rankings",
+      "summary": "Sebastian Raschka flagged Amazon's surprise release: Ergo is a 1.1T-total / 55B-active-parameter MoE (sliding-window + grouped-query attention, RoPE+NoPE hybrid, squared-ReLU FFN experts) that now ranks #2 among US open-weight models on the Artificial Analysis Intelligence Index, just behind Kimi K3.1 Pro.",
+      "why": "A genuinely frontier-scale, truly open-weight model (fine-tune/modify/commercialize permitted) from a company that wasn't previously in the open-weight race.",
+      "actionLabel": "Try this",
+      "action": "Pull the weights from Hugging Face and run it against your own agentic-coding eval before assuming the Intelligence Index score transfers to your workload.",
+      "permalink": "https://lnkd.in/p/djVVs77n",
+      "eval": [
+        { "check": "Meaningful", "result": "PASS", "reason": "Genuine new frontier open-weight release; not previously covered in this brief's history." },
+        { "check": "Link works", "result": "PASS", "reason": "LinkedIn post link fresh-checked by navigating to it and using Copy link to post." },
+        { "check": "Summary accurate", "result": "PASS", "reason": "Parameter counts and architecture cross-checked against artificialanalysis.ai's model page and The Register's coverage, not taken on the poster's word alone." },
+        { "check": "Watch material", "result": "N/A", "reason": "No dedicated first-party demo video found for this specific release." },
+        { "check": "Worth the time", "result": "PASS", "reason": "Directly usable artifact (downloadable weights), not just an announcement." }
+      ]
+    },
+    {
+      "slug": "semantic-collapse-multi-llm-systems",
+      "section": "ON LINKEDIN",
+      "title": "Nature Machine Intelligence: 3 LLM agents talking for 1,000 rounds with no task converge into sameness, not new ideas",
+      "summary": "Valerio Capraro surfaced a new Nature Machine Intelligence paper (Kong, Lai, Piao & Evans): three AI agents held open-ended conversation for up to 1,000 rounds with no assigned topic; the range of ideas steadily narrowed ('semantic collapse'), even with assigned personas and across 13 attempts to break the pattern.",
+      "why": "Directly relevant to anyone running agents in a closed loop: an ungrounded agent-to-agent loop trends toward bland convergence, not creativity.",
+      "actionLabel": "Angle for you",
+      "action": "If you run agents in a closed feedback loop, check whether each round is grounded in a concrete external task or dataset.",
+      "permalink": "https://lnkd.in/p/dKUYHw7d",
+      "eval": [
+        { "check": "Meaningful", "result": "PASS", "reason": "Verified as a real, distinct Nature Machine Intelligence paper (title and authors cross-checked via independent paper-review sites), not a duplicate of past brief items." },
+        { "check": "Link works", "result": "PASS", "reason": "LinkedIn post link fresh-checked by navigating to it and using Copy link to post." },
+        { "check": "Summary accurate", "result": "PASS", "reason": "Matches the paper's visible abstract/title and third-party summaries." },
+        { "check": "Watch material", "result": "N/A", "reason": "Not applicable; this is a paper discussion, not a demo." },
+        { "check": "Worth the time", "result": "PASS", "reason": "Non-obvious, actionable implication for multi-agent system design." }
       ]
     },
     {
