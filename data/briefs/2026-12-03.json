@@ -1,10 +1,19 @@
 {
   "date": "2026-12-03",
-  "notice": "Chrome access came back after the morning send. ON LINKEDIN is now real (2 items). TRENDING ON X was checked properly too, but nothing cleared the eval gate -- top candidates were a Community-Note-flagged fake, a stale repo being recycled as if new, and the same Amazon Ergo story already used on LinkedIn. WATCH QUEUE is still unchecked this run.",
+  "notice": "Chrome access came back after the morning send. ON LINKEDIN is now real (1 item -- a second candidate, Amazon Ergo, was caught and pulled as a duplicate of yesterday's SHIPPED item). TRENDING ON X was checked properly too, but nothing cleared the eval gate -- top candidates were a Community-Note-flagged fake, a stale repo being recycled as if new, and the Amazon Ergo story. WATCH QUEUE is still unchecked this run.",
   "skipped": [
-    { "section": "TRENDING ON X", "reason": "Checked with live browser access; nothing cleared the eval gate. Top candidates: a Community-Note-flagged fabricated post (fake 'Google released 10 agent design patterns' claim, debunked on the post itself), a stale July 2026 repo (andrewyng/openworker) being recycled by an engagement account as if new, and an independent benchmark post about Amazon Ergo that would duplicate the ON LINKEDIN item below." },
-    { "section": "WATCH QUEUE", "reason": "Not part of this run's follow-up check (user asked specifically for LinkedIn and X); still unchecked." },
-    { "section": "GITHUB PICK", "reason": "Tencent/LoopForge (6.2k stars, +149 today, live-verified) found and verified, included in the email and feedback artifact, but this public site schema has no GITHUB PICK section (see scripts/build.py SECTIONS)." }
+    {
+      "section": "TRENDING ON X",
+      "reason": "Checked with live browser access; nothing cleared the eval gate. Top candidates: a Community-Note-flagged fabricated post (fake 'Google released 10 agent design patterns' claim, debunked on the post itself), a stale July 2026 repo (andrewyng/openworker) being recycled by an engagement account as if new, and an independent benchmark post about Amazon Ergo -- which would have duplicated yesterday's (Dec 2) SHIPPED item regardless."
+    },
+    {
+      "section": "WATCH QUEUE",
+      "reason": "Not part of this run's follow-up check (user asked specifically for LinkedIn and X); still unchecked."
+    },
+    {
+      "section": "GITHUB PICK",
+      "reason": "Tencent/LoopForge (6.2k stars, +149 today, live-verified) found and verified, included in the email and feedback artifact, but this public site schema has no GITHUB PICK section (see scripts/build.py SECTIONS)."
+    }
   ],
   "items": [
     {
@@ -17,11 +26,31 @@
       "action": "Drop a REVIEW.md describing what actually matters into one folder you review a lot, then run /code-review there.",
       "permalink": "https://code.claude.com/docs/en/changelog",
       "eval": [
-        { "check": "Meaningful", "result": "PASS", "reason": "Genuine capability change, not a rehash; checked against recent log history, not a duplicate." },
-        { "check": "Link works", "result": "PASS", "reason": "Re-fetched fresh this run; shows both version entries clearly." },
-        { "check": "Summary accurate", "result": "PASS", "reason": "Matches the changelog's own wording for both versions." },
-        { "check": "Watch material", "result": "N/A", "reason": "Searched for a first-party demo of this specific feature; none found." },
-        { "check": "Worth the time", "result": "PASS", "reason": "Zero-cost, usable today by anyone on Claude Code." }
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine capability change, not a rehash; checked against recent log history, not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched fresh this run; shows both version entries clearly."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the changelog's own wording for both versions."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Searched for a first-party demo of this specific feature; none found."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Zero-cost, usable today by anyone on Claude Code."
+        }
       ]
     },
     {
@@ -34,28 +63,31 @@
       "action": "Run vercel security scan --repository on an existing repo to see the partition plan and cost estimate before spending anything.",
       "permalink": "https://vercel.com/changelog/vercel-security-deep-scans",
       "eval": [
-        { "check": "Meaningful", "result": "PASS", "reason": "Genuine new capability (full-branch on-demand scan vs push-only); not a duplicate of the earlier Security Review beta ship." },
-        { "check": "Link works", "result": "PASS", "reason": "Re-fetched fresh this run; content matches." },
-        { "check": "Summary accurate", "result": "PASS", "reason": "Matches the changelog's description of partitioning, parallel agents, and commit-history analysis." },
-        { "check": "Watch material", "result": "N/A", "reason": "Searched for a first-party demo of this specific feature; none found." },
-        { "check": "Worth the time", "result": "PASS", "reason": "Concrete, reusable mechanism; directly answers a past ask for more technical depth." }
-      ]
-    },
-    {
-      "slug": "amazon-ergo-open-weight-moe",
-      "section": "ON LINKEDIN",
-      "title": "Amazon enters the open-weight race with Ergo, a 1.1T-parameter MoE that just topped the US rankings",
-      "summary": "Sebastian Raschka flagged Amazon's surprise release: Ergo is a 1.1T-total / 55B-active-parameter MoE (sliding-window + grouped-query attention, RoPE+NoPE hybrid, squared-ReLU FFN experts) that now ranks #2 among US open-weight models on the Artificial Analysis Intelligence Index, just behind Kimi K3.1 Pro.",
-      "why": "A genuinely frontier-scale, truly open-weight model (fine-tune/modify/commercialize permitted) from a company that wasn't previously in the open-weight race.",
-      "actionLabel": "Try this",
-      "action": "Pull the weights from Hugging Face and run it against your own agentic-coding eval before assuming the Intelligence Index score transfers to your workload.",
-      "permalink": "https://lnkd.in/p/djVVs77n",
-      "eval": [
-        { "check": "Meaningful", "result": "PASS", "reason": "Genuine new frontier open-weight release; not previously covered in this brief's history." },
-        { "check": "Link works", "result": "PASS", "reason": "LinkedIn post link fresh-checked by navigating to it and using Copy link to post." },
-        { "check": "Summary accurate", "result": "PASS", "reason": "Parameter counts and architecture cross-checked against artificialanalysis.ai's model page and The Register's coverage, not taken on the poster's word alone." },
-        { "check": "Watch material", "result": "N/A", "reason": "No dedicated first-party demo video found for this specific release." },
-        { "check": "Worth the time", "result": "PASS", "reason": "Directly usable artifact (downloadable weights), not just an announcement." }
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine new capability (full-branch on-demand scan vs push-only); not a duplicate of the earlier Security Review beta ship."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched fresh this run; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the changelog's description of partitioning, parallel agents, and commit-history analysis."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Searched for a first-party demo of this specific feature; none found."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Concrete, reusable mechanism; directly answers a past ask for more technical depth."
+        }
       ]
     },
     {
@@ -68,11 +100,31 @@
       "action": "If you run agents in a closed feedback loop, check whether each round is grounded in a concrete external task or dataset.",
       "permalink": "https://lnkd.in/p/dKUYHw7d",
       "eval": [
-        { "check": "Meaningful", "result": "PASS", "reason": "Verified as a real, distinct Nature Machine Intelligence paper (title and authors cross-checked via independent paper-review sites), not a duplicate of past brief items." },
-        { "check": "Link works", "result": "PASS", "reason": "LinkedIn post link fresh-checked by navigating to it and using Copy link to post." },
-        { "check": "Summary accurate", "result": "PASS", "reason": "Matches the paper's visible abstract/title and third-party summaries." },
-        { "check": "Watch material", "result": "N/A", "reason": "Not applicable; this is a paper discussion, not a demo." },
-        { "check": "Worth the time", "result": "PASS", "reason": "Non-obvious, actionable implication for multi-agent system design." }
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Verified as a real, distinct Nature Machine Intelligence paper (title and authors cross-checked via independent paper-review sites), not a duplicate of past brief items."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "LinkedIn post link fresh-checked by navigating to it and using Copy link to post."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the paper's visible abstract/title and third-party summaries."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not applicable; this is a paper discussion, not a demo."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Non-obvious, actionable implication for multi-agent system design."
+        }
       ]
     },
     {
@@ -85,13 +137,39 @@
       "action": "Before fine-tuning any agent of your own, build a small held-out benchmark from its real traces first.",
       "permalink": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
       "eval": [
-        { "check": "Meaningful", "result": "PASS", "reason": "Real production case study with concrete metrics, not positioning copy; freshest LangChain post, not a duplicate." },
-        { "check": "Link works", "result": "PASS", "reason": "Re-fetched fresh this run; content matches." },
-        { "check": "Summary accurate", "result": "PASS", "reason": "Benchmark scores, cost figures and method comparison all checked against the source." },
-        { "check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item." },
-        { "check": "Worth the time", "result": "PASS", "reason": "Directly reusable methodology for agent fine-tuning work." }
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Real production case study with concrete metrics, not positioning copy; freshest LangChain post, not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched fresh this run; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Benchmark scores, cost figures and method comparison all checked against the source."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly reusable methodology for agent fine-tuning work."
+        }
       ]
     }
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "title": "Amazon Ergo open-weight MoE (LinkedIn, Sebastian Raschka)",
+      "stage": "step 4 (eval gate) -- caught after initial publish",
+      "reason": "Duplicate of amazon-ergo-frontier-open-weights, already covered as the lead SHIPPED item in the 2026-12-02 brief. Initially missed because the duplicate-check was run against LinkedIn/X content freshness, not cross-checked against the prior day's brief before the item was built and sent; corrected via follow-up email and artifact republish same day."
+    }
+  ]
 }
