@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-04",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "gastownhall/beads (29.4k stars, live-verified, 2.0k forks, 1.1k open issues, 766 PRs, last commit 3 days ago) found and verified, included in the email and feedback artifact, but this public site schema has no GITHUB PICK section (see scripts/build.py SECTIONS)."
+    }
+  ],
+  "items": [
+    {
+      "slug": "claude-code-mcp-add-web",
+      "section": "SHIPPED",
+      "title": "Claude Code ships claude mcp add --web, plus a more visible auto-compact and more auto-mode scrutiny (v2.1.334-336)",
+      "summary": "Three releases this week: v2.1.334 (Dec 1) added a search box to /model and surfaced the auto-compact window size in /config. v2.1.335 (Dec 3) added `claude mcp add --web`, which adds a remote MCP server as a claude.ai connector straight from the terminal on paid plans, plus Tab completion for /model, /effort, /mcp and other slash-command arguments. v2.1.336 (Dec 3) widened auto mode to review more Bash and PowerShell commands before running them.",
+      "why": "Connector setup used to mean leaving the terminal for claude.ai; now the whole loop -- add a connector, configure it, keep working -- stays in one place, and auto mode now double-checks more of what it's about to run on your machine.",
+      "actionLabel": "Try this",
+      "action": "Next time you'd normally open claude.ai to wire up a connector, try `claude mcp add --web <name>` from the terminal instead.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Three real shipped changes this week, not a rehash; checked against recent log history, not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched fresh this run; shows all three version entries."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the changelog's own wording for all three versions."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Searched for a first-party demo; none found."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Zero-cost, usable today by anyone on Claude Code."
+        }
+      ]
+    },
+    {
+      "slug": "mihail-eric-uber-agent-skills-eval",
+      "section": "ON LINKEDIN",
+      "title": "Mihail Eric breaks down how Uber proves its 5,000+ agent skills actually work",
+      "summary": "Uber went from 1 shared agent skill to 5,000+ in a year, invoked 1M+ times a month. Their process: price every invocation (12 metrics per skill), replay real prompts once with a skill and once without and have a blind judge pick the winner (dropping their warehouse-query skill cost 13% more tool calls, 6x more tool errors, 31% more time), don't chase a 100% eval pass rate (70-90% is often healthier), and let agents file their own bugs against a skill via an always-on reporting skill.",
+      "why": "A concrete, numbers-backed way to know whether an agent skill is actually helping or just adding noise, instead of guessing from vibes.",
+      "actionLabel": "Angle for you",
+      "action": "Pick one skill in your own harness and run the with/without A-B replay Uber describes -- even a handful of real prompts will tell you if it's pulling its weight.",
+      "permalink": "https://lnkd.in/p/djJd7G3R",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Real production case study with concrete metrics, not positioning copy; not a duplicate of prior briefs."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "LinkedIn post link fresh-checked via Copy link to post, recovered via search-box paste + zoom screenshot."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the post's own figures and framework."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not applicable; this is a write-up, not a demo."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly reusable eval methodology for agent skills work."
+        }
+      ]
+    },
+    {
+      "slug": "ed-donner-claude-code-projects-electron-port",
+      "section": "ON LINKEDIN",
+      "title": "Ed Donner lets Claude Code Projects' upgraded coordinator rewrite a 100k-line app as a desktop app -- 14 agents, 4.5 hours",
+      "summary": "Ed Donner gave Claude Code Projects (upgraded since its September launch) a single hard brief: turn his 100,000-line Python-backed web app into a cross-platform Electron desktop app, full backend rewrite included, using Sonnet 5.5 on Medium effort. 14 agents worked for 4.5 hours and produced working Mac and Windows installers. His caveat: he wouldn't use it for a new feature in an enterprise codebase -- it fits large, tightly-scoped, measurably-successful jobs like a full architecture port, not everyday feature work.",
+      "why": "A real data point on the actual scope Claude Code Projects is good for right now: big, bounded, success-criteria-clear jobs, not ordinary day-to-day tickets.",
+      "actionLabel": "Angle for you",
+      "action": "If you've got a large, well-scoped migration sitting on your backlog (a framework port, a backend rewrite), that's the shape of job worth trying Projects on -- not your next routine PR.",
+      "permalink": "https://lnkd.in/p/dZhDNvKp",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "A real, specific usage report with a stated caveat, not promotional copy; not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "LinkedIn post link fresh-checked via Copy link to post, recovered via search-box paste + zoom screenshot."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the post's own numbers (14 agents, 4.5 hours, 100k lines) and stated caveat."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not applicable; this is a write-up, not a demo."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Gives a concrete calibration for what Projects is and isn't good for."
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-pqc-lattice-research",
+      "section": "TRENDING ON X",
+      "title": "Anthropic's own research Claude finds a theoretical quantum attack on the math behind ML-KEM/ML-DSA -- 8 major tech companies respond",
+      "summary": "On Nov 30, Anthropic published four formally-verified (Lean 4) papers describing a theoretical quasi-polynomial quantum algorithm touching the lattice problems underlying ML-KEM and ML-DSA, the NIST-standardized post-quantum algorithms everyone is migrating to. The results are asymptotic and, by Anthropic's own account and outside reviewers, require \"galactic\"-scale computation -- no practical threat to deployed ML-KEM/ML-DSA today. On Dec 3, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing continued migration to post-quantum crypto.",
+      "why": "Not an emergency -- today's attack is impractical by a huge margin -- but it's a reminder that \"harvest now, decrypt later\" is a real category: encrypted traffic captured today could be decrypted later if an attack like this ever becomes practical.",
+      "actionLabel": "Angle for you",
+      "action": "No action needed on this specific result, but it's a good prompt to check whether your own services have real crypto-agility -- could you swap a TLS/cert algorithm without a rewrite if you had to?",
+      "permalink": "https://github.com/anthropics/formal-math/blob/main/lattices/README.md",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine first-party research result with real industry response; initial source mix-up (an unrelated older story) was caught and corrected before publish."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "First-party GitHub source re-verified directly via fetch after the correction."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Cross-checked against a secondary summary and the first-party repo README; asymptotic/non-practical nature stated accurately, not sensationalized."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not applicable; research announcement, not a demo."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant given ongoing PQC migration conversations in the industry."
+        }
+      ]
+    },
+    {
+      "slug": "dlai-agent-harness-engineering-course",
+      "section": "STUDY",
+      "title": "DeepLearning.AI ships a short course: Agent Harness Engineering",
+      "summary": "A new, free ~1-hour DeepLearning.AI course built around the open-source OpenWorker Harness SDK: wrap an LLM in a loop so it can decide its own next action, build a working file-organizing agent, then add guardrails (keeping API keys away from the model) and persistent memory (saving user preferences). Five short videos plus a hands-on code example and quiz.",
+      "why": "Maps closely onto harness-framework design work -- a fast way to compare your own design choices against a reference implementation.",
+      "actionLabel": "Try this",
+      "action": "Skip straight to the \"Agent Safety: Implementing Guardrails\" and \"Agent Memory\" lessons (about 13 minutes combined) and compare their approach to your own harness.",
+      "permalink": "https://learn.deeplearning.ai/courses/agent-harness-engineering",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Newly shipped course, not previously covered; verified via WebFetch of the actual syllabus after the course-listing page first failed to load."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Correct working course URL located via browser navigation + search, then confirmed with a clean fetch."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the syllabus: five lessons, guardrails, memory, hands-on code example."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Course page, not a standalone video."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Short, free, and directly applicable to ongoing harness work."
+        }
+      ]
+    },
+    {
+      "slug": "watch-tejas-kumar-coding-agent-harness",
+      "section": "WATCH QUEUE",
+      "title": "Build a Coding Agent Harness From an Empty Loop -- Tejas Kumar, IBM",
+      "summary": "A live-coded build of a TypeScript coding-agent harness from a bare while-loop up: tool registry, guard rails (step/token budgets, permission gates), context management (prompt caching plus auto-compaction around 90k tokens), splitting long tasks into clean-context sub-agent \"phases,\" swapping models (including running fully offline on IBM's own Granite via Ollama), and a clear build-vs-buy line.",
+      "why": "His own measured numbers: a 120-step task succeeds about 29% of the time as one long loop versus about 85% when split into 10 sub-agent phases of 12 tasks each -- splitting isn't just tidier, it roughly triples success.",
+      "actionLabel": "Worth the drive",
+      "action": "The phases.ts walkthrough (~43 min in) and the build-vs-buy breakdown (~52 min in) are the two most reusable ideas if you only have 15 minutes.",
+      "permalink": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+      "watch": {
+        "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ"
+      },
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Full transcript (272,258 chars) read by a forked subagent, not judged by title alone; distinct from prior watch-queue picks."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video URL and transcript both fetched successfully this run via TubeAlfred."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Phase-split success-rate numbers and build-vs-buy framing confirmed against the transcript."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "This is the watch item itself; timestamps estimated from transcript content."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Concrete measured numbers, not just opinion; directly useful for harness design."
+        }
+      ]
+    },
+    {
+      "slug": "watch-itamar-friedman-should-this-merge",
+      "section": "WATCH QUEUE",
+      "title": "Should This Merge? -- Itamar Friedman, Qodo",
+      "summary": "A framework for automating the PR-merge decision itself, not just code-review findings: score every change on three axes -- potential damage, blast radius, and behavioral complexity -- then route into auto-approve (low risk), human review (medium), or deeper review (high). Argues against having an agent score its own merge risk in the same session, since both agent and harness carry bias toward self-approval.",
+      "why": "A concrete scoring framework for deciding which AI-authored PRs are safe to auto-merge versus which ones genuinely need a human -- the actual bottleneck once agents can generate PRs faster than anyone can review them.",
+      "actionLabel": "Worth the drive",
+      "action": "11:42 total -- the three-axis framework (blast radius / complexity / potential damage) lands by about the 4-minute mark.",
+      "permalink": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+      "watch": {
+        "url": "https://www.youtube.com/watch?v=u97zh6Rx8to"
+      },
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Full transcript read and judged; distinct, concrete framework not previously covered."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video URL and transcript both fetched successfully this run via TubeAlfred."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Three-axis framework and self-approval-bias argument confirmed against the transcript."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "This is the watch item itself; timestamp estimated from transcript content."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Short (11:42), concrete, directly actionable."
+        }
+      ]
+    }
+  ]
+}
