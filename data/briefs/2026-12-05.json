@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-05",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "stablyai/orca (156.6k stars, live-verified, 10.1k forks, 5k+ issues, 4.5k+ PRs) found and verified, included in the email and feedback artifact, but this public site schema has no GITHUB PICK section (see scripts/build.py SECTIONS)."
+    },
+    {
+      "section": "TRENDING ON X",
+      "reason": "Nothing on X cleared the bar today -- candidates were either duplicates of items already sent, funding/business announcements, or too vague/old."
+    }
+  ],
+  "items": [
+    {
+      "slug": "claude-code-plugin-install-git",
+      "section": "SHIPPED",
+      "title": "Claude Code ships one-line plugin installs from any git URL (v2.1.337)",
+      "summary": "v2.1.337 (Dec 4) adds `/plugin install <git address>` -- install a Claude Code plugin directly from its git repository URL, without needing it published to a marketplace first. Ships alongside smaller fixes to /mcp output formatting.",
+      "why": "Anyone building or sharing a Claude Code plugin (including your own) can now hand someone a single command instead of walking them through marketplace registration -- lowers the bar for trying one-off or internal plugins.",
+      "actionLabel": "Try this",
+      "action": "Next time you want to try someone's plugin repo (or share your own), skip the marketplace step and just run `/plugin install <git address>`.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine new capability, not covered in any prior run."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched fresh this run; shows the v2.1.337 entry."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the changelog's own wording."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Searched the web and considered Anthropic's own channel; only third-party tutorials turned up -- no genuine first-party demo exists yet, so no watch line was forced."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Concrete time-saver for trying others' Claude Code plugins without marketplace registration."
+        }
+      ]
+    },
+    {
+      "slug": "arpit-bhayani-agent-memory-sql-log",
+      "section": "ON LINKEDIN",
+      "title": "Arpit Bhayani: give agents memory with an append-only event log and a read-only SQL tool -- not a vector DB",
+      "summary": "Agents forget because information disappears, not because retrieval is hard, Bhayani argues. His fix: write every interaction to an append-only event log (never update or delete), then give the agent a narrow, read-only SQL tool to query that log directly -- letting the agent decide what's relevant each time, instead of trying to pre-summarize or embed it.",
+      "why": "A simpler, more inspectable alternative to vector-store agent memory -- append-only logs are trivial to debug and audit, which a vector index isn't.",
+      "actionLabel": "Angle for you",
+      "action": "If your harness's memory currently round-trips through embeddings, try replacing it in one small experiment with an append-only table plus a scoped read-only query tool, and compare recall.",
+      "permalink": "https://www.linkedin.com/posts/arpitbhayani_agents-forget-things-because-information-share-7534464764496785408-eGVs/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Concrete, novel technique; not a duplicate of any prior brief."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-verified via live browser navigation this run (Copy link to post -> View post)."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the post's own text, captured directly."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not applicable; this is a write-up, not a demo."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly applicable technique for agent memory / harness work."
+        }
+      ]
+    },
+    {
+      "slug": "elvis-saravia-harnesstax-paper",
+      "section": "ON LINKEDIN",
+      "title": "Elvis Saravia flags \"HarnessTax\": the coding-agent harness you pick can cost 2-3x more for the same success rate",
+      "summary": "Sharing a new paper (Pan, Yang, Arabzadeh, Chiang, Stoica, Zaharia -- arXiv, Dec 3), Saravia highlights its core finding: running the same model in different agent harnesses produces close to the same task success rate, but wildly different cost -- Claude Code costs about 2.1x more than Pi for equivalent work with no success-rate gain, and Codex's own subagent harness runs about 3x the cost of a simple single-agent loop for the same success rate.",
+      "why": "A concrete, measured reminder that harness complexity is a cost lever, not a quality lever -- the fanciest orchestration doesn't necessarily buy a better outcome.",
+      "actionLabel": "Angle for you",
+      "action": "Worth benchmarking your own harness's cost-per-successful-task against its simplest possible version before adding more orchestration layers.",
+      "permalink": "https://www.linkedin.com/posts/omarsar_keep-your-harnesses-simple-folks-they-share-7534625829767577600-baAm/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "New arXiv paper (submitted Dec 3), concrete and surprising cost finding; not a duplicate."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the arXiv abstract this run, and re-verified the LinkedIn post link live."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the abstract's own figures (2.1x, 3x)."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not applicable; paper + post, not a demo."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly actionable for harness cost decisions."
+        }
+      ]
+    },
+    {
+      "slug": "langsmith-engine-goals",
+      "section": "STUDY",
+      "title": "LangSmith Engine adds \"Goals\": point it at a plain-English outcome, let it find and fix the agent failures blocking it",
+      "summary": "New Dec 3 feature for LangSmith's \"Engine\" (its agentic-improvement product): define a goal in natural language (e.g. \"reduce escalations to human support\"), and Engine tracks the relevant production metric, mines real traces for failures hurting it, and opens PRs with fixes -- instrumented so you can see whether the metric actually moved. LangChain's own internal Content Studio agent is the example used.",
+      "why": "Ties \"improve the agent\" work to a measured production outcome instead of only offline eval scores -- though so far the public example is LangChain's own internal use, not an external customer result.",
+      "actionLabel": "Angle for you",
+      "action": "If you're already on LangSmith, this is worth a look as a pattern even if you don't adopt the product: picking one real, measurable goal (not just an eval suite) to drive your next round of harness fixes.",
+      "permalink": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "New Dec 3 feature, not a rehash of the original Engine launch."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the blog post this run after resolving the correct URL via the blog's own index page."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the post's own description of the feature and example."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Blog post, not a standalone video."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Genuine, applicable pattern, with an honest caveat that the public example is internal-only."
+        }
+      ]
+    },
+    {
+      "slug": "watch-george-fraser-context-layer-fivetran",
+      "section": "WATCH QUEUE",
+      "title": "The New Job of the Data Team Is Providing Context to AI -- George Fraser, Fivetran",
+      "summary": "Fraser's argument: as AI agents start querying company databases directly, the data team's job shifts from building dashboards to building a curated \"context layer\" -- effectively an agents.md for your database -- that tells an agent which tables are current, what columns actually mean, and which joins are safe, rather than letting it guess from raw schema access.",
+      "why": "A clean, transferable version of the same curated-index-vs-raw-access tradeoff that shows up in codebase context work -- the data-team angle makes the tradeoff concrete with a different domain.",
+      "actionLabel": "Worth the drive",
+      "action": "~20 min -- the \"context layer\" framing (around the middle of the talk) is the one idea worth 5 minutes even if you skip the rest.",
+      "permalink": "https://www.youtube.com/watch?v=jluFLznjXSo",
+      "watch": {
+        "url": "https://www.youtube.com/watch?v=jluFLznjXSo"
+      },
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Full transcript read (not judged by title); genuine architectural content, distinct from prior picks."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video URL and transcript both fetched successfully this run via TubeAlfred."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Context-layer framing confirmed against the transcript."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "This is the watch item itself; no sponsor content detected."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Transferable pattern directly analogous to codebase-context work."
+        }
+      ]
+    },
+    {
+      "slug": "watch-cefalu-horthy-factory-work-streams",
+      "section": "WATCH QUEUE",
+      "title": "Stop Prompting, Start Delegating -- Ross Cefalu & Dex Horthy, Factory",
+      "summary": "About half vendor demo of Factory's \"Work Streams\" product, but the architectural half is concrete: they describe hitting real scaling limits around 30-40 concurrent agents with git worktrees (resource contention) versus full sandboxes (cost/latency), using a shared file system as cross-agent memory instead of message-passing, and a loop where human PR feedback gets codified into lint rules so the same mistake doesn't recur across agents.",
+      "why": "Disclosure: roughly the back half is a product walkthrough. The scaling-limits and feedback-to-lint-rule loop in the first half are specific enough to be useful regardless of whether you'd use Factory itself.",
+      "actionLabel": "Worth the drive",
+      "action": "The worktree-vs-sandbox scaling discussion and the lint-rule feedback loop are both in the first half -- skip the back half if you're not evaluating the product itself.",
+      "permalink": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+      "watch": {
+        "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw"
+      },
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Full transcript read; concrete architecture details not previously sent."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video URL and transcript both fetched successfully this run via TubeAlfred, after correcting a file/video_id mismatch from a parallel-dispatch ordering assumption."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Scaling-limit figures and lint-rule loop confirmed against the transcript."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "This is the watch item itself; sponsor/demo nature (~50%) disclosed explicitly."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Specific, reusable architecture ideas despite the disclosed product-demo portion."
+        }
+      ]
+    }
+  ]
+}
