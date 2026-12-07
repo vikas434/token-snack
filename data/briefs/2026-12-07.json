@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "slug": "cursor-multiplayer-agents",
+      "section": "SHIPPED",
+      "title": "Cursor ships multiplayer Cloud Agents in Slack, Teams, Linear, GitHub and Jira",
+      "summary": "Mention the agent in a shared thread and teammates can jump in and steer the same running session instead of starting their own. Agents now run under a team-owned service account rather than the starter's personal one, so personal secrets and files never attach to the shared VM; each teammate's own auth, approvals and billing apply to the part they steer.",
+      "why": "If your team already shares a coding agent in chat, this is the difference between everyone re-explaining context to their own copy and actually working the same thread together.",
+      "actionLabel": "Try this",
+      "action": "Next time two of you are debugging the same PR, steer the same agent session in the thread instead of running separate ones, and see how it routes approvals.",
+      "permalink": "https://cursor.com/changelog",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine capability change, re-verified live on the changelog, not a repeat of anything sent before."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched cursor.com/changelog live; entry text matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the fetched changelog text."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Searched for a first-party demo of this specific feature; none found."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly useful for a daily Cursor user working with a team."
+        }
+      ]
+    },
+    {
+      "slug": "langchain-ticketing-systems-for-agents",
+      "section": "STUDY",
+      "title": "Harrison Chase: ticketing systems are an unreasonably effective fix for the hardest agent-engineering problems",
+      "summary": "Breaks agent communication into four quadrants by who creates tickets and who closes them, each grounded in a named real system: human-to-agent (customer support, solves evals/specs), agent-to-human (an internal GTM agent's blocked-on-you dashboard, solves async human-in-the-loop) and agent-to-agent (a coding-agent platform's long-running workstreams, solves long-horizon state).",
+      "why": "Names the actual mechanism for something you've probably felt but not had a word for: a long-running or multi-agent harness falls apart in context, and a lightweight ticket, not a bigger prompt, is what holds state across that gap.",
+      "actionLabel": "Try this",
+      "action": "If your coding-agent harness spawns sub-agents or runs unattended, give it its own ticket board before reaching for a bigger context window.",
+      "permalink": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Fresh post, concrete framework with named real examples, not a repeat of a prior LangChain pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the post live; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the fetched post read directly."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant to agent-harness and multi-agent architecture design."
+        }
+      ]
+    },
+    {
+      "slug": "swyx-ai-systems-engineering",
+      "section": "TRENDING ON X",
+      "title": "A four-way diagnostic for why your coding agent actually failed",
+      "summary": "A systems-thinking take on agent engineering, with one reusable piece: when an agent fails, classify it as intelligence-bound (the model can't do it at any budget), efficiency-bound (too slow or expensive), context-bound (missing information) or throughput-bound (no compute or sandbox capacity) — each points to a different fix.",
+      "why": "A fast triage for the question you ask every time an agent run goes wrong: model problem, cost problem, context problem, or infra problem? Picking the wrong one wastes the retry.",
+      "actionLabel": "Angle for you",
+      "action": "Next failed agent run, check the four bounds before changing your prompt: no fix at all means intelligence-bound; slow or pricey means efficiency; wrong because it didn't know something means context; stalls on capacity means throughput.",
+      "permalink": "https://www.latent.space/p/aisys",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Fresh post today, not a repeat; prior similar discourse-only X items were cut, this one carries a reusable diagnostic."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the post live; content matches."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the fetched summary."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Concrete triage technique, not pure industry commentary."
+        }
+      ]
+    },
+    {
+      "slug": "watch-semantic-routing-ibm-coding-agent",
+      "section": "WATCH QUEUE",
+      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+      "summary": "Short explainer built around one chapter that walks semantic routing through an AI coding agent specifically: simple requests to small local models, hard problems to reasoning models, sensitive data kept on safer routes, prompt-injection caught before it reaches the model, and cache reuse by language. Judged from its description and chapter list, not a full transcript, because the transcript tool was out of credits this run.",
+      "why": "A concrete shape for not sending every request to the biggest model — a routing decision that shows up directly in harness and cost design.",
+      "actionLabel": "Worth the drive",
+      "action": "About 7 minutes; skip to the coding-agent chapter if short on time.",
+      "permalink": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Fresh, specific coding-agent chapter, not previously sent."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video loads and is public."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the video's own description and chapter list, read directly."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Short, specific, directly on topic."
+        }
+      ]
+    },
+    {
+      "slug": "watch-machine-trust-anthropic",
+      "section": "WATCH QUEUE",
+      "title": "Machine Trust: a framework for trustworthy agent systems",
+      "summary": "A conference talk, not a product pitch, building a framework for trustworthy agent systems around model, boundaries, observation and response, using a managed-agents feature as the worked example: credentials, network limits, human-signed policy ceilings, session security reviews and monitoring, then how evidence should expand or shrink an agent's permissions over time. Judged from its description and chapter list, not a full transcript, because the transcript tool was out of credits this run.",
+      "why": "The concrete version of how much to let an agent do unsupervised — a real policy and boundary model instead of a vibes-based approval list.",
+      "actionLabel": "Worth the drive",
+      "action": "About 26 minutes; the bounding-agents and policy-ceiling segment is the most directly reusable part.",
+      "permalink": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Fresh conference talk, not previously sent, genuine security/trust architecture content."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video loads and is public."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the video's own description and chapter list, read directly."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Concrete, reusable security/boundary framework for agent harnesses."
+        }
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Vercel changelog items (all sources)",
+      "stage": "step 3",
+      "reason": "Excluded by standing instruction after repeated not-useful feedback on Vercel SHIPPED picks."
+    },
+    {
+      "title": "Claude Code changelog",
+      "stage": "step 3",
+      "reason": "No entries newer than the version already covered in a prior brief."
+    },
+    {
+      "title": "OpenAI API changelog (admin settings, health alerts)",
+      "stage": "step 3",
+      "reason": "Too internal/platform-admin-facing, not a compelling capability change."
+    },
+    {
+      "title": "Anthropic news (cryptography joint statement)",
+      "stage": "step 3",
+      "reason": "Discourse/policy continuation of a story already covered, not a product ship."
+    },
+    {
+      "title": "GitHub trending alternatives (icm-architect, chrome-devtools-mcp, openui, and others)",
+      "stage": "step 3",
+      "reason": "Passed over for an item with stronger verified adoption signal."
+    },
+    {
+      "title": "X: other accounts checked",
+      "stage": "step 3",
+      "reason": "Discourse with no concrete angle, funding/business announcements, or duplicates of items already covered."
+    },
+    {
+      "title": "ON LINKEDIN",
+      "stage": "step 3",
+      "reason": "linkedin.com required sign-in again this run; section skipped for reachability, not content."
+    }
+  ]
+}
