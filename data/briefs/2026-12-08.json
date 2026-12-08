@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-08",
+  "notice": "Lighter day: ON LINKEDIN, STUDY and TRENDING ON X were all empty (LinkedIn hit a sign-in wall; LangChain/DeepLearning.AI/AlphaSignal had nothing new; nothing on X cleared the bar). GITHUB PICK (icm-architect) was chosen but is omitted from this public file because the site's section schema does not yet include GITHUB PICK -- see README/build.py.",
+  "skipped": [
+    {
+      "section": "ON LINKEDIN",
+      "reason": "Feed hit a sign-in wall this run; could not be checked."
+    },
+    {
+      "section": "TRENDING ON X",
+      "reason": "Candidates were duplicates of recent items, funding/pricing announcements, or self-promotional; nothing cleared the bar."
+    },
+    {
+      "section": "STUDY",
+      "reason": "LangChain, DeepLearning.AI and AlphaSignal were all checked; nothing new today."
+    }
+  ],
+  "items": [
+    {
+      "slug": "claude-code-2-1-339-remote-control-code-mode",
+      "section": "SHIPPED",
+      "title": "Claude Code 2.1.339 brings Remote Control, /background and /fork into Code Mode, plus Haiku 5.5",
+      "summary": "Dec 7 release: Haiku 5.5 added to /model on Bedrock/Vertex/Foundry; Remote Control, /background and /fork now work inside Code Mode, with live output streaming for Remote Control sessions; Remote Control now asks before turning on by default; permission prompts wait while you have an unsent message.",
+      "why": "Code Mode used to mean giving up some of Claude Code's own tooling -- this closes that gap.",
+      "actionLabel": "Try this",
+      "action": "Next long-running task, try /background from inside Code Mode instead of babysitting the terminal.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine new release (Dec 7), not a repeat of the 2.1.337 item already sent earlier this week."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the changelog live this step; content matched."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the fetched changelog entry."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Searched for a first-party demo specific to this point release; none found."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Remote Control/background/fork reaching Code Mode affects daily mod-authoring workflow directly."
+        }
+      ]
+    },
+    {
+      "slug": "watch-philipp-schmid-delete-90-percent-harness",
+      "section": "WATCH QUEUE",
+      "title": "I deleted 90% of my harness (And It Got Better) -- Philipp Schmid, Google DeepMind",
+      "summary": "Description + chapters read (transcript tool was out of credits this run, disclosed). Compares four coding-agent harnesses across roughly 350 tasks; shows stronger models do more by chaining Bash commands than calling structured tools, and that accuracy alone hides real cost differences between harness designs.",
+      "why": "A rare apples-to-apples comparison of harness design choices with real cost numbers attached.",
+      "actionLabel": "Worth the drive",
+      "action": "16 minutes. The harness accuracy-vs-cost comparison runs roughly 6:18-11:11.",
+      "permalink": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Substantive conference talk with real measurements, not a repeat of any prior Watch Queue pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video page loaded live this run, public, from the AI Engineer conference channel."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the video's own description and chapter list, read via the page itself (not a full transcript -- credits exhausted, disclosed)."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly on daily harness-engineering work; 16 minutes."
+        }
+      ]
+    },
+    {
+      "slug": "watch-justin-poehnelt-ast-grep-agent-migrations",
+      "section": "WATCH QUEUE",
+      "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep -- Justin Poehnelt, Helen's Foundry",
+      "summary": "Description + chapters read (transcript tool again out of credits, same disclosure). Walks through finishing a real codebase migration with coding agents using ast-grep rules, shrinking ignore lists and temporary skills, then benchmarks rules vs. skills vs. linters for cost and correctness.",
+      "why": "The exact failure mode of an agent-driven migration that compiles and passes tests but leaves inconsistent patterns behind, with a concrete, benchmarked fix.",
+      "actionLabel": "Worth the drive",
+      "action": "24 minutes. The practical migration checklist is at 22:15.",
+      "permalink": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Concrete, benchmarked technique, not a repeat of any prior pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video page loaded live this run, public, from the AI Engineer conference channel."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the video's own description and chapter list (description+chapters fallback, disclosed)."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly applicable to agent-driven migrations in a Java/TS codebase; 24 minutes."
+        }
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Cursor changelog: Multiplayer Agents Everywhere you Work",
+      "stage": "step 3",
+      "reason": "Duplicate -- already sent in a prior day's brief."
+    },
+    {
+      "title": "OpenAI Java SDK 5.0",
+      "stage": "step 3",
+      "reason": "SDK dependency/plumbing update, not a compelling capability change."
+    },
+    {
+      "title": "Anthropic/OpenAI joint statement on cryptography",
+      "stage": "step 3",
+      "reason": "Continuation of a story already sent and marked not useful."
+    },
+    {
+      "title": "swyx: GitHub needs collective moderation primitives",
+      "stage": "step 3",
+      "reason": "Mostly opinion/feature request, not a released tool; low relevance to daily coding work."
+    },
+    {
+      "title": "Several GitHub trending repos (openui, chrome-devtools-mcp, Infisical, local-inference engines)",
+      "stage": "step 3",
+      "reason": "Established/not newly surging, or low relevance to coding-agent/SDLC focus."
+    }
+  ]
+}
