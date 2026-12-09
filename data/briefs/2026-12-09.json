@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-09",
+  "notice": "GITHUB PICK (OpenUI) was chosen but is omitted from this public file because the site's section schema does not yet include GITHUB PICK -- see README/build.py (same known gap as prior days).",
+  "items": [
+    {
+      "slug": "claude-code-2-1-340-mv-allow-rule",
+      "section": "SHIPPED",
+      "title": "Claude Code 2.1.340: accept edits mode now asks before every `mv` -- scheduled and headless runs need an explicit allow rule",
+      "summary": "Dec 8 release. Accept-edits mode used to let a plain `mv` through silently; now it asks every time, including in headless, background and scheduled runs -- those need an allow rule such as `Bash(mv *)` or they stall. Also in this release: auto mode blocks browser/simulator actions from MCP servers that its safety check flags; computer use on macOS 15+ runs in the background; Claude Code on the web gets live output for more commands.",
+      "why": "If you run Claude Code unattended and it ever renames or moves a file, this release can make that step silently hang on its next run, waiting on a permission prompt no one is there to answer.",
+      "actionLabel": "Try this",
+      "action": "Check every headless or scheduled Claude Code config for a Bash(mv *) (or narrower) allow rule before its next run.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Genuine new release (Dec 8), not a repeat of the 2.1.339 item already sent on Dec 8's run."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-fetched the changelog live at eval time; exact bullet text confirmed."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Quoted directly from the changelog's Changed section."},
+        {"check": "Watch material", "result": "N/A", "reason": "Searched for a first-party demo specific to this point release; none found."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly affects any unattended/scheduled Claude Code run, including this very pipeline."}
+      ]
+    },
+    {
+      "slug": "arpit-bhayani-ai-agent-db-guardrails",
+      "section": "ON LINKEDIN",
+      "title": "Arpit Bhayani: four ways to put guardrails between an AI agent and your database -- only one he'd actually ship",
+      "summary": "Walks through read-only MCP mode, inspecting SQL text, read-only transactions, and a least-privilege database role -- and argues for the last one: read-only by default, capped rows, a role scoped to just the tables the agent needs, a statement timeout, and isError:true on failure. Top comments add: scope the role to views (not base tables) so columns like email/phone never come back, and point reads at a replica.",
+      "why": "The actual checklist for the exact thing you're warned not to do but everyone does anyway -- wire an agent to a real database.",
+      "actionLabel": "Angle for you",
+      "action": "If any MCP server you've built touches a real database, check it against this list today: default read-only role, capped rows, statement timeout, views instead of base tables for PII.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535913956067078145/",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Concrete technique post, not a repeat of any prior LinkedIn pick; not duplicate of his Dec 2 harness post (different topic)."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-opened the permalink live at eval time; content and comment thread matched."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Matches the post text and top comments read directly."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Concrete, immediately-applicable checklist; clears the 'where do I use this' bar."}
+      ]
+    },
+    {
+      "slug": "matt-pocock-debuggable-dev-server-agents",
+      "section": "ON LINKEDIN",
+      "title": "Matt Pocock: the environment your coding agent runs in matters more than which model you use",
+      "summary": "His claim: an agent with a debuggable, clickable dev server beats a better model paired with a worse environment. Top comment splits the problem: a debuggable server solves reproduction, but an agent eyeballing its own UI is still grading its own homework -- the pass/fail decision belongs in a deterministic test environment. Other replies add: seed the server with realistic data, and give the agent one concrete repro step.",
+      "why": "A short, specific checklist for the environment you hand a coding agent, naming the exact trap of letting an agent verify its own UI changes.",
+      "actionLabel": "Angle for you",
+      "action": "Next agent-driven task, separate the two loops: a clickable dev server to debug against, and a deterministic test command that decides pass/fail.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7535978484129722369/",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Concrete, discussion-rich post with a real technique in the comments; not a repeat of any prior pick."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-opened the permalink live at eval time; content and comment thread matched."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Matches the post and its top comments read directly."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly applicable to how he sets up agent dev/test environments."}
+      ]
+    },
+    {
+      "slug": "langchain-cogent-security-production-scale",
+      "section": "STUDY",
+      "title": "How Cogent Security runs agent observability at real production scale with LangSmith",
+      "summary": "Their supply-side agents produce 50,000+ traces, 1.1M model calls and 1.35M tool calls a week, all routed through LangSmith, an hourly production grader, and LangSmith Engine sampling traces to surface failure modes offline evals missed -- in one case flagging the same 3 production issues engineers had already found, and catching tool-argument mismatches in 99 of 494 traces in a 48-hour sample.",
+      "why": "A real account of what agent observability looks like past a demo and into genuine production volume -- the specific numbers are the useful part, not the vendor framing.",
+      "actionLabel": "Try this",
+      "action": "Borrow the shape of their setup for any agent you instrument: one tracing layer, an automated grader on a schedule, and trace sampling aimed at failure modes your evals don't cover.",
+      "permalink": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Genuine adoption/case-study post (Dec 8), not a release-notes rehash; not previously sent."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-fetched the case study live at eval time; content matched the summary."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Numbers and claims checked line-by-line against the fetched post."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Concrete production-scale numbers relevant to anyone instrumenting agent observability."}
+      ]
+    },
+    {
+      "slug": "simonw-cohere-transcribe-browser-webgpu",
+      "section": "TRENDING ON X",
+      "title": "Simon Willison: Cohere's Transcribe 2 Nano, quantized to ~265MB, runs live speech-to-text fully in the browser -- even Mobile Safari",
+      "summary": "Posted today: Robert Wittams got Cohere's Transcribe 2 Nano running entirely client-side on WebGPU, with speaker diarization and waveform views, working in Mobile Safari on an iPhone with no server round-trip. Live demo on a public Hugging Face Space.",
+      "why": "A genuinely small, open speech model doing real-time transcription with zero backend is a real option now for any feature needing voice input without a server.",
+      "actionLabel": "Angle for you",
+      "action": "If you've assumed live transcription needs a server call, open the demo and check the latency yourself -- WebGPU client-side inference at this size actually works.",
+      "permalink": "https://x.com/simonw/status/2130396474257309968",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Posted hours before this run (1:47 AM Dec 9), genuine buildable demo, not discourse-only."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-opened the permalink live at eval time; timestamp and content confirmed."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Matches the post text read directly."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Concrete, buildable, clears the 'where do I use this' bar for X items."}
+      ]
+    },
+    {
+      "slug": "watch-cole-medin-claude-code-harness-audit",
+      "section": "WATCH QUEUE",
+      "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now) -- Cole Medin",
+      "summary": "Description + chapters read (transcript tool was out of credits this run, disclosed). Walks through Claude Code's /claude-api harness-audit: it finds agent-harness code written for older models and proposes fixes as a diff. Cole runs it against one of his own real AI layers and shows what it found, what it kept, and where he'd push back. Contains a short sponsor segment (Sonar) around 4:40.",
+      "why": "A direct walkthrough of a built-in tool that audits your own Claude Code mods/skills for parts that quietly became dead weight as models changed.",
+      "actionLabel": "Worth the drive",
+      "action": "12 minutes. Skip to 5:45 for how the audit works, or 11:44 for the one-liner to run it yourself.",
+      "permalink": "https://www.youtube.com/watch?v=-K91f75tYjU",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Substantive, specific walkthrough of a real feature, not a repeat of any prior Watch Queue pick."},
+        {"check": "Link works", "result": "PASS", "reason": "Video page loaded live this run, public, Cole Medin's own channel."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Matches the video's own description and chapter list read via window.ytInitialPlayerResponse (description+chapters fallback, disclosed -- TubeAlfred at 0 credits)."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly on his own harness/mod-maintenance workflow; 12 minutes; sponsor segment disclosed."}
+      ]
+    },
+    {
+      "slug": "watch-hf-dont-train-model-evolve-harness",
+      "section": "WATCH QUEUE",
+      "title": "Don't Train the Model, Evolve the Harness -- Hugging Face",
+      "summary": "Description + chapters read (transcript tool still out of credits, disclosed). Covers Joel Niklaus's research: an automated Meta-Harness loop that rewrites only the harness around a frozen open model, lifting it from a 0% pass rate on a legal-agent benchmark to frontier-model level without touching a weight. Introduces the Mismanaged Geniuses Hypothesis. No sponsor segment.",
+      "why": "Directly on the question his harness-engineering work keeps running into: how much of a capability gap is actually a harness problem.",
+      "actionLabel": "Worth the drive",
+      "action": "16 minutes. The arXiv paper and project page are linked in the description for the full methodology.",
+      "permalink": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Substantive research content with a named paper, not clickbait, not a repeat."},
+        {"check": "Link works", "result": "PASS", "reason": "Video page loaded live this run, public, Hugging Face's own channel."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Matches the video's own description read via window.ytInitialPlayerResponse (description+chapters fallback, disclosed)."},
+        {"check": "Watch material", "result": "N/A", "reason": "Not a SHIPPED item."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly relevant to harness-engineering research interest; no sponsor content; 16 minutes."}
+      ]
+    }
+  ],
+  "dropped": [
+    {"title": "Cursor changelog", "stage": "step 3", "reason": "Newest entry (Dec 7) already covered in a prior brief; nothing new."},
+    {"title": "OpenAI changelog (Java SDK 5.0, Admin API, Health alerts)", "stage": "step 3", "reason": "Plumbing/internal platform updates, not compelling capability changes."},
+    {"title": "Anthropic news (PQC joint statement follow-up)", "stage": "step 3", "reason": "Continuation of a story already sent and marked not useful."},
+    {"title": "DeepLearning.AI: AI Prompting for Everyone", "stage": "step 3", "reason": "Page calls it a new course but it was first published/announced in May 2026; stale, not newly launched."},
+    {"title": "LangChain: Building Persistent Agents", "stage": "step 3", "reason": "Vendor white-paper/framing piece, more conceptual than concrete; the Cogent Security case study was the stronger, more concrete pick."},
+    {"title": "swyx: Codex/Antigravity user-count commentary", "stage": "step 3", "reason": "Stats/discourse comparison, no buildable angle."},
+    {"title": "Vercel (all sources)", "stage": "step 3", "reason": "Standing Vercel-fatigue exclusion: 3 of 4 recent Vercel SHIPPED items marked not useful plus an explicit general note; excluded from the pool by default."}
+  ]
+}
