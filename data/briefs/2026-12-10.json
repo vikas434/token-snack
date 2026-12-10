@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-10",
+  "notice": "GITHUB PICK (context-mode) was chosen but is omitted from this public file because the site's section schema does not yet include GITHUB PICK -- see README/build.py (same known gap as prior days).",
+  "skipped": [
+    {
+      "section": "ON LINKEDIN",
+      "reason": "Could not be checked at all this run (an access issue on every available route), not a quality judgment -- distinct from a normal empty section."
+    }
+  ],
+  "items": [
+    {
+      "slug": "claude-code-2-1-341-sandbox-credentials",
+      "section": "SHIPPED",
+      "title": "Claude Code 2.1.341: sandboxed commands stop reading your saved SSH and cloud logins by default",
+      "summary": "Dec 9 release. Previously, a command running in Claude Code's sandbox (or under auto mode) could read saved SSH keys, cloud CLI tokens and similar credentials from disk -- now that's off by default. Allow a specific one back in with sandbox.filesystem.allowRead, or restore the old behavior with sandbox.credentials.preset set to \"none\". Also in this release: 56 bug fixes (scheduled tasks running in several sessions at once, memory growth from large repeated file edits), faster /compact and /rewind, and Remote Control's \"Compare against\" view.",
+      "why": "If you run Claude Code sandboxed or in auto mode -- including a scheduled task like this one -- a stray command could previously read credentials it had no business touching; now it can't unless you explicitly say so.",
+      "actionLabel": "Try this",
+      "action": "If you rely on sandboxed execution for anything (CI, scheduled tasks, auto mode), check whether a workflow depended on the old default before you update -- then opt back in only the one credential it actually needs via sandbox.filesystem.allowRead.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine new release (Dec 9); a different, broader item than the 2.1.340 mv-rule item sent Dec 9 and marked not useful -- a general security-default change, not narrow pipeline plumbing."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched the changelog live at eval time; bullet text confirmed."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the changelog's Changed section, quoted directly."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Searched for a first-party demo specific to this point release; none found."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Affects anyone running sandboxed/auto-mode Claude Code, including unattended scheduled runs."
+        }
+      ]
+    },
+    {
+      "slug": "dlai-adapting-web-apps-for-ai-agents",
+      "section": "STUDY",
+      "title": "DeepLearning.AI: Adapting Web Applications for AI Agents",
+      "summary": "A new short course (updated Dec 9, 2026) teaching how to score a site's \"agent readiness,\" find exactly where an agent gets stuck using it, fix those gaps, and re-score -- covering AI catalogs, agent skills, WebMCP (exposing a site's actions as tools an agent can call), and agent authorization/payments approaches. Guest speakers include a Google editor of the WebMCP spec.",
+      "why": "Agents are starting to browse and act on web apps the way users do, and WebMCP -- a standard the course's own guest speakers help write -- is shaping up to decide which sites an agent can actually use.",
+      "actionLabel": "Try this",
+      "action": "Run the course's agent-readiness scorer against one of your own side projects before building anything new, and see exactly where an agent gets stuck on it today.",
+      "permalink": "https://www.deeplearning.ai/courses/adapting-web-applications-for-ai-agents/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Confirmed via the course page itself (shows \"Updated Dec 9, 2026\") as a genuinely fresh course, after an initial search surfaced an unrelated stale 2025 course as a red herring."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened the course page live at eval time."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the course description and syllabus read directly."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly relevant to his work adapting services for agent consumption."
+        }
+      ]
+    },
+    {
+      "slug": "simonw-qwen-local-datasette-agent",
+      "section": "TRENDING ON X",
+      "title": "Simon Willison: Qwen 3.5 4B and Qwen 4 35B-A3B run a real coding/SQL agent locally -- no API key needed",
+      "summary": "Posted today: both models work as local engines for Datasette Agent, handling SQL reliably, with the larger 35B-A3B model able to build custom JS dashboards from a prompt, alongside a new datasette-llama-server plugin for running the local models directly.",
+      "why": "A genuinely free, local, no-API-key agent that handles SQL and builds dashboards is a real option now for prototyping, not just a toy demo.",
+      "actionLabel": "Angle for you",
+      "action": "If you've been paying for API calls to prototype an agent, try swapping in Qwen 3.5 4B locally for the next one -- it's small enough to run on a laptop and the SQL handling is reportedly solid.",
+      "permalink": "https://x.com/simonw/status/2130831125681693005",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Posted today, genuine buildable local-agent demo, not discourse-only."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-opened the permalink live at eval time; content confirmed."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the post text read directly."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Concrete, buildable, clears the 'where do I use this' bar."
+        }
+      ]
+    },
+    {
+      "slug": "watch-superlinear-13-terms-steer-agents",
+      "section": "WATCH QUEUE",
+      "title": "13 Terms Expert Engineers Use to Steer Coding Agents -- Superlinear",
+      "summary": "Description + chapters read (transcript tool out of credits this run, disclosed). Thirteen precise engineering terms -- nine-patch, coyote time, blue-green deployment, feature flags, test oracle, golden testing, tautological tests, \"make impossible states unrepresentable,\" \"parse, don't validate,\" and others -- each with a concrete before/after example of what the term gets an agent to do. No sponsor segment.",
+      "why": "The right two-word term can replace 100 words of prompt explanation and get an agent to do exactly what you meant on the first try.",
+      "actionLabel": "Worth the drive",
+      "action": "41 minutes. Each term comes with its own concrete before/after prompt example you can start reusing immediately.",
+      "permalink": "https://www.youtube.com/watch?v=LodCVVSBKpM",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Substantive, specific technique list, not a repeat of any prior Watch Queue pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video page loaded live this run, public."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the video's own description and chapter list read via window.ytInitialPlayerResponse (description+chapters fallback, disclosed -- transcript tool at 0 credits)."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly reusable prompt vocabulary; 41 minutes; no sponsor content."
+        }
+      ]
+    },
+    {
+      "slug": "watch-ibm-devsecops-ai-coding-agents",
+      "section": "WATCH QUEUE",
+      "title": "DevSecOps for AI Coding Agents: Why Scanning Isn't Enough -- IBM Technology",
+      "summary": "Description + chapters read (same transcript-credit fallback, disclosed). Walks through governing AI coding agents end to end: why scanning the code an agent writes misses what the agent was allowed to do, controlling agent permissions/access, building a DevSecOps pipeline for AI-assisted development, and keeping a human in the approval path. Brief newsletter plug in the description; otherwise straight educational content.",
+      "why": "Vulnerability scanning catches what an agent wrote, not what it was allowed to do -- this is the access-control and governance layer around the agent itself.",
+      "actionLabel": "Worth the drive",
+      "action": "11 minutes, chaptered -- skip to 4:12 for controlling what agents can do, or 7:03 for going beyond vulnerability scanning.",
+      "permalink": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Substantive governance content, not a repeat of any prior pick."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Video page loaded live this run, public, IBM Technology's own channel."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Matches the video's own description/chapters read via window.ytInitialPlayerResponse fallback, disclosed."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Not a SHIPPED item."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Governance/access-control angle distinct from the scanning-only framing most coverage of this topic takes; 11 minutes, chaptered."
+        }
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "GitHub: hindsightai/hindsight",
+      "stage": "step 3",
+      "reason": "Strong overall adoption but weaker today-velocity signal than context-mode; context-mode chosen instead for this slot."
+    },
+    {
+      "title": "GitHub: agentvivekkumar/dontbemichael",
+      "stage": "step 3",
+      "reason": "Narrower, more novelty-project feel; less substance/adoption than context-mode."
+    },
+    {
+      "title": "GitHub: openai/codex-security",
+      "stage": "step 3",
+      "reason": "Strong relevance but lower daily star velocity relative to size; context-mode judged the better balance of velocity and substance."
+    },
+    {
+      "title": "DeepLearning.AI: Build Apps with Windsurf's AI Coding Agents",
+      "stage": "step 3",
+      "reason": "Initial search surfaced this as a 'new' course, but its own page confirms it dates to Feb 2025 -- stale, not newly launched; replaced with the genuinely updated Adapting Web Applications for AI Agents course."
+    },
+    {
+      "title": "Vercel (all sources)",
+      "stage": "step 3",
+      "reason": "Standing Vercel-fatigue exclusion from repeated not-useful verdicts and a general note; excluded from the candidate pool by default."
+    }
+  ]
+}
