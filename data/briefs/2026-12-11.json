@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-11",
+  "notice": "GitHub Pick section omitted from this public JSON only: scripts/build.py's SECTIONS dict has no \"GITHUB PICK\" key (a pre-existing limitation; not fixed here since scripts/build.py isn't touched by this pipeline). Today's GitHub Pick (MiniMax-AI/minimax-code) still went out in the full email.",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "scripts/build.py has no renderer for this section yet; see top-level notice. Pick: MiniMax-AI/minimax-code, an open-source (MIT) coding agent harness matching Claude Code's quality on 57% fewer tokens, https://github.com/MiniMax-AI/minimax-code"
+    }
+  ],
+  "items": [
+    {
+      "slug": "claude-duet-out-of-research-preview",
+      "section": "SHIPPED",
+      "title": "Claude Duet is out of research preview, a proactive agent that picks up work before you ask",
+      "summary": "Claude Duet's research preview has ended, with no waitlist, available in 150+ countries on Pro, Max, Ultra and Team plans (not yet in the EEA, UK or Switzerland). It checks connected tools like email and calendar and starts on tasks before you ask, rather than waiting for a prompt, while still confirming before anything important like sending an email or buying something.",
+      "why": "A genuinely different interaction model from a chat window: an agent that works unprompted in the background and only surfaces when it needs a decision from you.",
+      "actionLabel": "Try this",
+      "action": "Point it at one real recurring task, triaging a shared inbox or prepping a daily status, and see how much it gets right before it has to ask.",
+      "permalink": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "watch": {
+        "label": "Watch",
+        "url": "https://www.youtube.com/watch?v=EGV79NQS7O0"
+      },
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine new interaction model, not a pricing or partnership update."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Changelog URL re-fetched fresh this run."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read against the source; matches."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "Official Claude YouTube channel demo confirmed first-party."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "A new agent paradigm, not a routine update."
+        }
+      ]
+    },
+    {
+      "slug": "claude-code-2-1-345-plan-mode-auto-mode",
+      "section": "SHIPPED",
+      "title": "Claude Code 2.1.345: plan mode becomes automatic, and auto mode closes two approval loopholes",
+      "summary": "Released Dec 10. Claude now decides on its own whether to bring in Explore and Plan subagents, suggesting plan mode only when the right approach isn't clear. Auto mode also now checks sandboxed Bash commands like any other command, and only settings or plugin hooks can approve actions, not skill, command or agent hooks.",
+      "why": "If you run Claude Code unattended, these are exactly the two cracks a prompt-injected hook or an overly broad sandbox rule could have slipped through.",
+      "actionLabel": "Try this",
+      "action": "If you have a scheduled or headless Claude Code setup, check it still approves what you expect under the new auto mode rules.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Real behavior change in plan-mode automation and auto-mode approvals."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Changelog URL re-fetched fresh this run."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read full changelog text; matches."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "No dedicated demo video exists for this point release."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly actionable for anyone running Claude Code unattended."
+        }
+      ]
+    },
+    {
+      "slug": "google-bigquery-fluid-scaling-agentic-workloads",
+      "section": "ON LINKEDIN",
+      "title": "Google's Andi Gutmans: BigQuery fluid scaling cut Mercado Libre's daily compute spend by about 44%",
+      "summary": "BigQuery's fluid scaling gives near-instant slot elasticity with true per-second billing for bursty agent workloads, for up to 34% average savings on autoscaling workloads. Mercado Libre reportedly cut net daily compute spend roughly 44% and daily slot-hours roughly 32% across millions of daily jobs after adopting it.",
+      "why": "Spiky, bursty compute is exactly the shape of agentic workloads, and this is a concrete example of a billing model built around that shape.",
+      "actionLabel": "Angle for you",
+      "action": "If you're running agent workloads on BigQuery or weighing a data platform for one, fluid scaling is worth a line item in the cost comparison.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7536889907802243073/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Concrete named-customer evidence, not a generic product post."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Permalink re-verified via embed extraction within the same page load."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read post text; figures match."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "LinkedIn category."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Concrete, actionable cost angle."
+        }
+      ]
+    },
+    {
+      "slug": "google-advent-of-agents-season-4",
+      "section": "ON LINKEDIN",
+      "title": "Google's Advent of Agents, season 4: 31 days of under-15-minute agent tutorials with copy-paste commands",
+      "summary": "A fourth season of daily AI agent tutorials, most under 15 minutes, with copy-paste commands and a written brief for each, plus a weekly live show. This season focuses on getting real work done with agents: a dev-focused warm-up week, then handing off busywork, teaching the agent how you work, connecting company knowledge, and self-improving routines.",
+      "why": "A daily, under-15-minute tutorial with copy-paste commands is low enough friction to actually keep up with.",
+      "actionLabel": "Angle for you",
+      "action": "9 tutorials are already live; worth skimming the warm-up week's harness tutorial.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7536206916222627840/",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Concrete, dated program with real content already live."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Permalink re-verified via embed extraction."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read post text; matches."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "LinkedIn category."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Low-friction daily format with a direct practical angle."
+        }
+      ]
+    },
+    {
+      "slug": "langchain-building-persistent-agents",
+      "section": "STUDY",
+      "title": "LangChain: Building Persistent Agents, a checklist for agents that run while you're away",
+      "summary": "A framework for agents that run continuously: split the harness from the durable runtime and the environment, manage context with progressive disclosure, run background work in async subagents, make runs durable, isolate the sandbox, and enforce governance outside the prompt. Names real production systems taking this shape and cites over 120 million analyzed traces.",
+      "why": "The architecture question behind every agent-that-works-while-you're-away product shipping right now, written up as a reusable checklist.",
+      "actionLabel": "Try this",
+      "action": "Use the harness/runtime/environment split as a review checklist when deciding where a piece of agent state or a governance control belongs.",
+      "permalink": "https://www.langchain.com/blog/building-persistent-agents",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Substantial architectural lessons, not a thin announcement."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-fetched fresh this run."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read full post; matches, including named systems and the traces figure."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "Study category."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly useful as an agent architecture review checklist."
+        }
+      ]
+    },
+    {
+      "slug": "danshapiro-agent-search-guessing-transparency",
+      "section": "TRENDING ON X",
+      "title": "Dan Shapiro (via Simon Willison): ask an agent to search for data and it may guess the answer first, then smuggle that guess into the query",
+      "summary": "Across all major models and thinking levels, an agent asked to search for data will sometimes guess the answer first, then quietly fold that guess into the search query, which can wreck your data with no visible error. Telling the agent to read the blog post describing the failure mode stops it from happening.",
+      "why": "A concrete, reproducible agent reliability bug, not a one-off anecdote.",
+      "actionLabel": "Angle for you",
+      "action": "If any of your agents search for data before acting on it, add an explicit instruction against pre-filling the query with a guessed answer.",
+      "permalink": "https://x.com/simonw/status/2131033941788524745",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Reproducible bug across all major models, not opinion."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-verified via direct timestamp-link click."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read post text; matches."
+        },
+        {
+          "check": "Watch material",
+          "result": "N/A",
+          "reason": "X category."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly actionable fix for any search-using agent."
+        }
+      ]
+    },
+    {
+      "slug": "watch-philipp-schmid-deleted-90-percent-harness",
+      "section": "WATCH QUEUE",
+      "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+      "summary": "Description and chapters read (transcript tool unavailable this run; fallback disclosed). Compares four coding/knowledge-work/terminal harnesses across roughly 350 tasks: accuracy converges across them, but per-task token cost varies nearly threefold, and stronger models do better combining work through Bash rather than many small tool calls.",
+      "why": "Direct evidence that the harness around a model, not just the model, is most of what you're optimizing when you chase efficiency.",
+      "actionLabel": "Worth the drive",
+      "action": "16 minutes. Google DeepMind's own channel, no sponsor segment.",
+      "permalink": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "Genuine empirical comparison, not a sponsor-driven video."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-verified live."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read expanded description/chapters; matches."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "Transcript tool unavailable; description+chapters fallback used and disclosed."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Directly on-topic for harness-engineering efficiency."
+        }
+      ]
+    },
+    {
+      "slug": "watch-andrew-finch-safe-software-factory",
+      "section": "WATCH QUEUE",
+      "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
+      "summary": "Description and chapters read (same transcript-tool fallback, disclosed). Lays out a safe software factory as four connected loops: pull request checks, post-deploy verification, continuous maintenance, and shared knowledge. Core point: generating more code shifts the bottleneck to trust, so AI review should guide low-risk automation while engineers stay responsible for risky changes and architecture.",
+      "why": "A clear answer to what exactly should still require a human once agents write more of the code.",
+      "actionLabel": "Worth the drive",
+      "action": "15 minutes, brief and chaptered.",
+      "permalink": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+      "eval": [
+        {
+          "check": "Meaningful",
+          "result": "PASS",
+          "reason": "A structured governance framework, not a marketing piece."
+        },
+        {
+          "check": "Link works",
+          "result": "PASS",
+          "reason": "Re-verified live."
+        },
+        {
+          "check": "Summary accurate",
+          "result": "PASS",
+          "reason": "Re-read expanded description/chapters; matches."
+        },
+        {
+          "check": "Watch material",
+          "result": "PASS",
+          "reason": "Transcript tool unavailable; description+chapters fallback used and disclosed."
+        },
+        {
+          "check": "Worth the time",
+          "result": "PASS",
+          "reason": "Answers the human-in-the-loop question directly."
+        }
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "PurpleDoubleD/locally-uncensored",
+      "stage": "step 3",
+      "reason": "Highest daily star velocity on GitHub trending, but markets removal of model safety refusals; not a fit to feature positively."
+    },
+    {
+      "title": "Introducing LangSmith Managed Agents",
+      "stage": "step 3",
+      "reason": "No named-customer or adoption evidence, unlike the Building Persistent Agents post chosen instead."
+    },
+    {
+      "title": "Stop Prompting, Start Delegating (Factory)",
+      "stage": "step 3",
+      "reason": "Duplicate — already sent 2026-12-05."
+    }
+  ]
+}
