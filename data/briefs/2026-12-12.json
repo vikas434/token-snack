@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-12",
+  "notice": "GitHub Pick section omitted from this public JSON only: scripts/build.py's SECTIONS dict has no \"GITHUB PICK\" key (pre-existing limitation, not fixed here). Today's GitHub Pick (hindsightai/hindsight) still went out in the full email.",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "scripts/build.py has no renderer for this section yet; see top-level notice. Pick: hindsightai/hindsight, an agent memory system built around consolidated beliefs rather than raw vector recall, 71k stars (+1,279 today, live-verified), https://github.com/hindsightai/hindsight"
+    },
+    {
+      "section": "STUDY",
+      "reason": "Cut to zero today: LangChain's two newest posts lacked named-customer evidence or were already sent, DeepLearning.AI had nothing new, AlphaSignal is still stuck on a Nov 12 issue (30-day gap)."
+    }
+  ],
+  "items": [
+    {
+      "slug": "claude-code-2-1-346-hook-script-edit-check",
+      "section": "SHIPPED",
+      "title": "Claude Code 2.1.346 closes an auto-mode gap: your own hook scripts now get checked for edits too",
+      "summary": "Released Dec 11. Auto mode now checks edits to the scripts your PreToolUse and PermissionRequest hooks run, the same as any other file, closing a way an unattended agent could quietly weaken its own permission gate. The same release keeps Claude Code's own program read-only in the sandbox on macOS/Linux and adds sandbox.allowNewRepositories for macOS.",
+      "why": "If you run Claude Code in auto mode, like this very pipeline does, this closes a real way an agent could edit its own safety checks without anyone noticing.",
+      "actionLabel": "Try this",
+      "action": "If you rely on PreToolUse or PermissionRequest hooks for a scheduled or headless setup, check their scripts are in version control so an edit would show up in a diff.",
+      "permalink": "https://code.claude.com/docs/en/changelog",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Closes a real auto-mode security gap, not a routine bump."},
+        {"check": "Link works", "result": "PASS", "reason": "Changelog URL re-fetched fresh this run."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read against the source; matches."},
+        {"check": "Watch material", "result": "N/A", "reason": "No dedicated demo video exists for this point release."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly relevant to this pipeline's own unattended setup."}
+      ]
+    },
+    {
+      "slug": "arpit-bhayani-tool-description-token-cost",
+      "section": "ON LINKEDIN",
+      "title": "Arpit Bhayani: with 300+ connected systems, tool descriptions alone can eat 50-70k tokens before your prompt even lands",
+      "summary": "Tool descriptions resend on every turn; an MCP gateway with 300+ connected systems can mean 1,500+ tools and 50-70k tokens of descriptions before any input. Three fixes: tool search (load only what's needed), trimming (name the fields you want back), and code mode (call tools from a short script, read only the output).",
+      "why": "A direct, three-option fix for a cost problem that gets worse every time you connect one more tool to a harness.",
+      "actionLabel": "Angle for you",
+      "action": "Tally how many tools and connectors your own harness currently loads by default, and see whether tool-search or code-mode would cut more than you'd expect.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7537367404306182144/",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Concrete numbers and three named fixes, not vague discourse."},
+        {"check": "Link works", "result": "PASS", "reason": "Permalink re-navigated, author/content confirmed matching."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read post text against drafted summary."},
+        {"check": "Watch material", "result": "N/A", "reason": "LinkedIn category."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly actionable, clears the where-do-I-use-this bar."}
+      ]
+    },
+    {
+      "slug": "zach-blumenfeld-agent-instruction-protocol",
+      "section": "ON LINKEDIN",
+      "title": "Neo4j's Zach Blumenfeld: compiling agent instructions into a graph you can inspect, audit and repeat",
+      "summary": "Presented at AWS re:Invent: Agent Instruction Protocol (AIP), open source, compiles agent instructions into an execution graph instead of a flat prompt, so the procedure an agent follows can be inspected, audited and repeated.",
+      "why": "Turning agent instructions into an inspectable graph structure, rather than opaque prose, is close to the representation problem in semantic code knowledge graph research.",
+      "actionLabel": "Angle for you",
+      "action": "Try AIP on one workflow you already want an agent to follow reliably, and compare its graph trace against the same workflow as a plain skill or prompt.",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7537254745774800896/",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "A specific new open-source protocol, not an opinion post."},
+        {"check": "Link works", "result": "PASS", "reason": "Permalink re-navigated, author/content confirmed matching."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read post text against drafted summary."},
+        {"check": "Watch material", "result": "N/A", "reason": "LinkedIn category."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Close to his own SCKG research angle, concrete try-it suggestion given."}
+      ]
+    },
+    {
+      "slug": "simonw-pelican-reasoning-tier-test",
+      "section": "TRENDING ON X",
+      "title": "Simon Willison's pelican test catches a quality gap between reasoning-effort tiers on GPT-6.3 Astra",
+      "summary": "His long-running pelican-riding-a-bicycle SVG benchmark found GPT-6.3 Astra's \"xhigh\" reasoning effort drew a correct bicycle, while \"max\" put the back foot and pedal in front of the tire instead of behind it.",
+      "why": "A 30-second, visual sanity check you can run yourself, rather than trusting a reasoning-effort tier's name or price to tell you it's actually better.",
+      "actionLabel": "Angle for you",
+      "action": "Before you switch a workflow to a new reasoning-effort tier, run the same pelican-on-a-bicycle SVG prompt across the tiers you're choosing between as a quick smoke test.",
+      "permalink": "https://x.com/simonw/status/2131497608992678109",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Concrete, visual, instantly-checkable finding, not pure discourse; borderline given recent X-item fatigue but passes on balance."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-checked live."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read post text; matches."},
+        {"check": "Watch material", "result": "N/A", "reason": "X category."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Comes with a specific reusable angle (smoke-test before switching tiers)."}
+      ]
+    },
+    {
+      "slug": "watch-cole-medin-claude-code-second-brain",
+      "section": "WATCH QUEUE",
+      "title": "My Claude Code Second Brain Saves Me 25+ Hours a Week — Cole Medin",
+      "summary": "Description and chapters read (TubeAlfred at 0 transcript credits again this run; fallback disclosed). Builds a \"second brain\" for Claude Code around Four Cs: Context, Capabilities (skills), Cadence, and Connections, then live-builds a weekly-review skill with Plan Mode.",
+      "why": "Directly addresses re-explaining project context to an agent every session, the same problem a Drive-logged, memory-backed pipeline like this one exists to solve.",
+      "actionLabel": "Worth the drive",
+      "action": "18 minutes. #ad disclosure present at top of description; the walkthrough itself is organic.",
+      "permalink": "https://www.youtube.com/watch?v=TNUPV_hMCo0",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Concrete system with a live skill-build demo, not just a title claim."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-checked via tab navigation."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read description/chapters; matches."},
+        {"check": "Watch material", "result": "PASS", "reason": "Transcript unavailable (TubeAlfred 402); description+chapters+comments fallback used and disclosed."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly on-topic for this pipeline's own context problem."}
+      ]
+    },
+    {
+      "slug": "watch-justin-poehnelt-ast-grep-agent-migrations",
+      "section": "WATCH QUEUE",
+      "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen's Foundry",
+      "summary": "Description and chapters read (same TubeAlfred fallback, disclosed; no sponsor segment seen). A real agent-driven migration to the Effect library using ast-grep static-analysis rules, a shrinking ignore list, and throwaway vs. permanent skills, benchmarked against each other.",
+      "why": "A benchmarked, concrete method for large-scale agent-driven code migration, not just an anecdote about one migration going well.",
+      "actionLabel": "Worth the drive",
+      "action": "24 minutes. AI Engineer channel, chaptered, no sponsor segment.",
+      "permalink": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Benchmarked method, not an anecdote."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-checked live."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read description/chapters; matches."},
+        {"check": "Watch material", "result": "PASS", "reason": "Transcript unavailable (TubeAlfred 402); description+chapters fallback used and disclosed."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly relevant to automated-software-factory/migration interests."}
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Introducing LangSmith Managed Agents",
+      "stage": "step 3",
+      "reason": "No named-customer or adoption evidence."
+    },
+    {
+      "title": "Cursor is now Grok Build (rebrand/changelog)",
+      "stage": "step 3",
+      "reason": "Actual merger dated Nov 30; most recent entries were minor bug-fix grab-bags, not fresh enough."
+    },
+    {
+      "title": "MiniMax-AI/minimax-code",
+      "stage": "step 1 (duplicate)",
+      "reason": "Already sent 2026-12-11."
+    }
+  ]
+}
