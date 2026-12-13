@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-13",
+  "notice": "GitHub Pick section omitted from this public JSON only: scripts/build.py's SECTIONS dict has no \"GITHUB PICK\" key (pre-existing limitation, not fixed here). Today's GitHub Pick (cloudflare/security-audit-skill) still went out in the full email.",
+  "skipped": [
+    {
+      "section": "GITHUB PICK",
+      "reason": "scripts/build.py has no renderer for this section yet; see top-level notice. Pick: cloudflare/security-audit-skill, a coding-agent skill for multi-phase security audits with independently re-verified findings, 86.3k stars (+6.3k today, live-verified on the repo page, not the trending list or an API), https://github.com/cloudflare/security-audit-skill"
+    }
+  ],
+  "items": [
+    {
+      "slug": "anthropic-unified-claude-changelog",
+      "section": "SHIPPED",
+      "title": "Anthropic ships one changelog for the Claude apps, Claude Code, and the Platform",
+      "summary": "Posted via Anthropic's own Claude account on X, Dec 10. One page (claude.com/changelog) now tracks what's new across Claude apps, Claude Code, and the Claude Platform, filterable by product or launch stage, with an RSS feed to subscribe. Previously these lived in three separately-updated places.",
+      "why": "If you want to watch Anthropic's side of the landscape yourself between briefs, this is now one page and one RSS feed instead of three.",
+      "actionLabel": "Try this",
+      "action": "Subscribe to the RSS feed and filter to Claude Code + Platform at beta/GA stage, so research-preview churn doesn't flood the feed.",
+      "permalink": "https://claude.com/changelog",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "A genuinely new, practical tool for tracking Anthropic's own releases, not a routine bump. Checked against the full item history: no prior brief has covered this."},
+        {"check": "Link works", "result": "PASS", "reason": "claude.com/changelog re-fetched fresh this run; loads real, current entries (top entry was Claude Duet out of research preview)."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read the official @claudeai X post and the live changelog page; matches."},
+        {"check": "Watch material", "result": "N/A", "reason": "No demo video exists for a documentation/changelog launch."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly useful for exactly the kind of tracking this pipeline itself does."}
+      ]
+    },
+    {
+      "slug": "claude-code-2-1-345-resume-workflows",
+      "section": "SHIPPED",
+      "title": "Claude Code 2.1.345: resume a workflow that failed or that you stopped, without re-running finished agents",
+      "summary": "Released Dec 10. Press p in /workflows to resume a multi-agent workflow that failed partway or that you stopped yourself; agents that had already finished don't run again.",
+      "why": "Any multi-agent pipeline you run for hours (including a scheduled one like this) used to mean a full re-run after a crash or an interruption; this makes a partial failure cheap to recover from.",
+      "actionLabel": "Try this",
+      "action": "Next time a long /workflows run gets interrupted or fails partway, try p instead of reflexively restarting it from scratch.",
+      "permalink": "https://code.claude.com/docs/en/changelog#2-1-345",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "A real workflow-resilience feature, not a narrow permission/sandbox internals item (the pattern recent not_useful verdicts flagged)."},
+        {"check": "Link works", "result": "PASS", "reason": "Deep-linked changelog anchor re-fetched fresh this run; content confirmed under the 2.1.345 heading."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Quoted directly from the live changelog entry text."},
+        {"check": "Watch material", "result": "N/A", "reason": "No dedicated demo video exists for this point release."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Practical for anyone running long or scheduled multi-agent workflows."}
+      ]
+    },
+    {
+      "slug": "shubhamsaboo-open-capture",
+      "section": "ON LINKEDIN",
+      "title": "Shubham Saboo open-sources \"Open Capture\": your coding agent records its own UI changes and posts the demo to the PR",
+      "summary": "A reverse-engineered, open-source take on OpenAI Codex's closed-source \"Capture\" plugin. Records desktop or browser UI, edits the footage, and posts an approved demo clip straight to a GitHub PR or GitLab MR. Works with Claude Code, Codex, Cursor, Antigravity, or any MCP-capable agent. Zero npm dependencies.",
+      "why": "A real, working alternative to a closed-source demo-recording plugin, usable in whichever of your agents you're already running.",
+      "actionLabel": "Angle for you",
+      "action": "Drop it into one of your side projects' repos and have the agent attach a Before/After clip to its own next PR.",
+      "permalink": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "A working, concrete tool, not a conceptual post; confirmed via GitHub code search that the specific plugin path and its full implementation genuinely exist in the repo (an earlier WebFetch pass against a stale cached copy of the repo had missed it)."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-verified live via GitHub code search and the repo's own top-level README, which links the same plugins/open-capture/ path."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read the plugin's own README directly (output formats, supported agents, zero-dependency claim all confirmed)."},
+        {"check": "Watch material", "result": "N/A", "reason": "LinkedIn category."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Short, concrete, immediately applicable to his own side projects."}
+      ]
+    },
+    {
+      "slug": "danshapiro-search-smuggling",
+      "section": "TRENDING ON X",
+      "title": "Dan Shapiro: your agent's search queries are quietly leaking the number it's guessing, and it gets worse the harder it thinks",
+      "summary": "1,075 runs across 11 models and 4 reasoning-effort levels: in over half of runs, the model \"smuggled\" a guessed numeric answer into its own search query before it had evidence for it, rising from 32% at low reasoning effort to 79% at the highest. A tested \"Read this first\" link mitigation dropped smuggling from 42/131 to 0/190.",
+      "why": "If any of your own agents search the web before answering a numeric question, this is a concrete, measured failure mode to check for.",
+      "actionLabel": "Angle for you",
+      "action": "Grep your own agents' logged search queries for numbers that shouldn't be there yet.",
+      "permalink": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Rigorous, quantified finding (1,075 runs, 13,248 searches) with a tested mitigation, not a hot take."},
+        {"check": "Link works", "result": "PASS", "reason": "Full post re-fetched fresh this run."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Numbers quoted directly from the post."},
+        {"check": "Watch material", "result": "N/A", "reason": "X/blog category."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Concrete where-do-I-use-this angle: audit your own agents' search queries."}
+      ]
+    },
+    {
+      "slug": "qwen-svg-editable-code-generation",
+      "section": "STUDY",
+      "title": "Qwen-SVG: one model generates images, video, and audio as editable SVG-style code instead of pixels",
+      "summary": "2.2k stars, 72 forks, from the Qwen team (arXiv 2612.15631). Images/video as <path>/<animateTransform>, text as <text>, audio as <cosine>/<band> elements decoded in-browser by JavaScript, all from one shared code representation you can open and edit directly.",
+      "why": "Generating structured, editable code instead of opaque pixels/waveforms is the same bet structured-representation research makes on code over raw blobs.",
+      "actionLabel": "Try this",
+      "action": "Skim the arXiv paper's examples section for how it handles the audio case specifically; that's the part most likely to generalize to a non-visual domain.",
+      "permalink": "https://github.com/QwenLM/Qwen-SVG",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "A genuine model/paper release with a real GitHub repo and arXiv paper, not a rumor."},
+        {"check": "Link works", "result": "PASS", "reason": "Repo re-fetched fresh this run; stars/forks and paper link confirmed live."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read README directly for the element-level mechanism description."},
+        {"check": "Watch material", "result": "N/A", "reason": "GitHub/paper category."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Mechanism-level item that explains how, not just what, per the standing preference for how-it-works items."}
+      ]
+    },
+    {
+      "slug": "watch-composio-agent-swarms",
+      "section": "WATCH QUEUE",
+      "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+      "summary": "Description and chapters read (TubeAlfred at 0 transcript credits this run, disclosed). AI Engineer conference talk, no sponsor-promotion flag. Chapters cover moving beyond coding agents, agent-driven attacks and defense, a security-monitoring agent swarm, scoped access across company apps, and prompt-injection defenses via Composio's own Firewall.",
+      "why": "Operational detail on running many narrow agents with scoped access across a real company's systems, including defending the swarm itself against prompt injection.",
+      "actionLabel": "Worth the drive",
+      "action": "22 minutes. Worth it for the prompt-injection-defense and scoped-access chapters if you're designing any multi-agent setup with real system access.",
+      "permalink": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "Concrete chapters on security, scoping and cost, not a generic talk title."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-checked live via the video page."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read the chapter list directly; matches."},
+        {"check": "Watch material", "result": "PASS", "reason": "Transcript unavailable (TubeAlfred 0 credits); description+chapters fallback used and disclosed."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Directly relevant to building/operating agentic systems at scale."}
+      ]
+    },
+    {
+      "slug": "watch-kiro-crew-team-of-one",
+      "section": "WATCH QUEUE",
+      "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+      "summary": "Description and chapters read (same TubeAlfred fallback, disclosed; no sponsor-promotion flag). AI Engineer conference talk from AWS's Kiro team on orchestrating several coding agents as one person, with chapters on Kiro Crew and a hands-on workshop link.",
+      "why": "A first-party AWS talk on the actual failure mode of running multiple coding agents yourself (supervision overhead).",
+      "actionLabel": "Worth the drive",
+      "action": "18 minutes. If you're already juggling more than one coding agent day to day, this is the one to actually watch.",
+      "permalink": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+      "eval": [
+        {"check": "Meaningful", "result": "PASS", "reason": "A named product feature (Kiro Crew) with real chapters, not a vague conference recap."},
+        {"check": "Link works", "result": "PASS", "reason": "Re-checked live via the video page."},
+        {"check": "Summary accurate", "result": "PASS", "reason": "Re-read the chapter list and workshop link directly; matches."},
+        {"check": "Watch material", "result": "PASS", "reason": "Transcript unavailable (TubeAlfred 0 credits); description+chapters fallback used and disclosed."},
+        {"check": "Worth the time", "result": "PASS", "reason": "Addresses a problem (agent supervision overhead) directly relevant to daily coding-agent use."}
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "OpenAI ships GPT-6.3 Astra (persistent mode, 3x usage increase)",
+      "stage": "step 3 (duplicate)",
+      "reason": "The model's launch was already surfaced in the Dec 12 brief via the Simon Willison pelican-test item, which explicitly called it \"a brand-new model, released the same day\"; covering the same launch again a day later, even from a different angle (persistent mode/benchmarks vs. reasoning-tier quality), read as repetitive rather than genuinely new."
+    },
+    {
+      "title": "My Claude Code Second Brain Saves Me 25+ Hours a Week — Cole Medin",
+      "stage": "step 1 (duplicate)",
+      "reason": "Exact same video already sent in the Dec 12 Watch Queue."
+    },
+    {
+      "title": "Anthropic Just Released A New Way Of Using Claude Code — AI LABS",
+      "stage": "step 3",
+      "reason": "Video carries YouTube's own \"Includes paid promotion\" disclosure plus a description saturated with affiliate/sponsor links (magicx.ai, ailabspro.io, theroundup.so, autometa.dev); content itself looked like a rehash of already-covered Claude Code changelog ground rather than new substance."
+    }
+  ]
+}
