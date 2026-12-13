@@ -82,3 +82,15 @@ h2.sec{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--fa
   .why{background:#f0f4f8;color:#000}
   a{color:#000;text-decoration:underline}
 }
+
+/* Subscribe box (top and bottom of every page) */
+.snack-sub{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--pass);padding:14px 16px;margin:0 0 18px}
+.snack-sub-title{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.snack-sub-title strong{color:var(--text)}
+.snack-sub-form{display:flex;gap:8px;flex-wrap:wrap;margin:0}
+.snack-sub-label{position:absolute;left:-9999px}
+.snack-sub-form input[type=email]{flex:1 1 220px;min-width:0;padding:9px 10px;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--border)}
+.snack-sub-form button{padding:9px 16px;font:inherit;font-weight:600;color:#fff;background:var(--pass);border:0;cursor:pointer}
+.snack-sub-form button:disabled{opacity:.6;cursor:wait}
+.snack-sub-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.snack-sub-note{margin:8px 0 0;font-size:13px;color:var(--muted);min-height:1em}

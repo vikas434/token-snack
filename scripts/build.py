@@ -41,6 +41,39 @@ SITE_DESCRIPTION = (
 # Prefer SITE_URL from the environment; otherwise the live Vercel URL.
 SITE_URL = (os.environ.get("SITE_URL") or "https://token-snack.vercel.app").rstrip("/")
 DEFAULT_OG_IMAGE = f"{SITE_URL}/assets/og-banner.jpg"
+# Where the subscribe box posts (learn-genai API, double opt-in).
+SNACK_API_URL = (os.environ.get("SNACK_API_URL") or "https://api-production-b49d9cac.up.railway.app").rstrip("/")
+
+
+def subscribe_box(where: str) -> str:
+    """The 'email me each issue' box, shown at the top and bottom of every page. Wired by SUBSCRIBE_SCRIPT."""
+    return (
+        '<section class="snack-sub" data-snack-sub aria-label="Get Token Snack by email">'
+        '<p class="snack-sub-title"><strong>Get Token Snack in your inbox.</strong> '
+        "One short email each morning, around 9:30 AM IST. Free. Unsubscribe in one click.</p>"
+        '<form class="snack-sub-form" novalidate>'
+        f'<label class="snack-sub-label" for="snack-email-{where}">Email address</label>'
+        f'<input id="snack-email-{where}" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>'
+        '<input class="snack-sub-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'
+        '<button type="submit">Email me</button></form>'
+        '<p class="snack-sub-note" role="status" aria-live="polite"></p></section>'
+    )
+
+
+SUBSCRIBE_SCRIPT = (
+    "<script>(function(){var API=" + json.dumps(SNACK_API_URL) + ";"
+    """
+function wire(box){var f=box.querySelector('form'),n=box.querySelector('.snack-sub-note'),b=f.querySelector('button');
+f.addEventListener('submit',function(e){e.preventDefault();var em=f.elements.email.value.trim();
+if(!em){n.textContent='Enter your email address first.';return}
+b.disabled=true;n.textContent='';
+fetch(API+'/notify',{method:'POST',headers:{'Content-Type':'application/json'},
+body:JSON.stringify({email:em,topics:['token-snack'],source:'token-snack',website:f.elements.website.value})})
+.then(function(r){if(r.ok){f.hidden=true;n.textContent='Almost done: check your inbox and click the link to confirm.'}
+else{b.disabled=false;n.textContent=r.status===429?'Too many tries. Please wait a minute and try again.':'That did not work. Check the address and try again.'}})
+.catch(function(){b.disabled=false;n.textContent='We could not reach the server. Please try again.'})})}
+Array.prototype.forEach.call(document.querySelectorAll('[data-snack-sub]'),wire)})();</script>"""
+)
 
 
 def logo_mark(mask_id: str = "bite") -> str:
@@ -227,9 +260,12 @@ def page(
   <button class="theme" type="button" aria-label="Toggle dark mode" onclick="var r=document.documentElement,n=(r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark'?'light':'dark';r.dataset.theme=n;try{{localStorage.setItem('ddai-theme',n)}}catch(e){{}}">◐</button></nav>
 </header>
 <main class="wrap">
+{subscribe_box("top")}
 {body}
+{subscribe_box("bottom")}
 </main>
 <footer class="foot"><span class="foot-brand">{logo_mark("bite-f")}</span> {esc(SITE_NAME)} — {esc(SITE_TAGLINE)}. Picked, cut and eval-checked daily. Every link is first-party.</footer>
+{SUBSCRIBE_SCRIPT}
 </body>
 </html>
 """
