@@ -94,3 +94,4 @@ h2.sec{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--fa
 .snack-sub-form button:disabled{opacity:.6;cursor:wait}
 .snack-sub-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .snack-sub-note{margin:8px 0 0;font-size:13px;color:var(--muted);min-height:1em}
+.snack-sub-form[hidden]{display:none}
